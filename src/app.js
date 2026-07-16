@@ -13,6 +13,15 @@ const state = {
 
 const $ = (selector) => document.querySelector(selector);
 
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
 function textMatch(paper, query) {
   if (!query) return true;
   const haystack = [
@@ -124,7 +133,7 @@ function renderVenue(venue) {
     <article class="venue ${open ? "open" : ""}">
       <button class="venueTop" type="button" data-toggle="${venue.id}">
         <div class="venueTitle">
-          <h3>${venue.short} · ${venue.name}</h3>
+          <h3>${escapeHtml(venue.short)} · ${escapeHtml(venue.name)}</h3>
           <div class="badges">
             <span class="badge">${venue.type === "journal" ? "期刊" : "会议"}</span>
             <span class="badge">${venue.ccfLevel}</span>
@@ -137,7 +146,7 @@ function renderVenue(venue) {
       </button>
       <div class="venueBody">
         <div class="venueControls">
-          <label>当前栏检索<input data-query="${venue.id}" value="${query}" type="search" placeholder="搜索 ${venue.short} 下的文章" /></label>
+          <label>当前栏检索<input data-query="${escapeHtml(venue.id)}" value="${escapeHtml(query)}" type="search" placeholder="搜索 ${escapeHtml(venue.short)} 下的文章" /></label>
           <label>排序
             <select data-sort="${venue.id}">
               <option value="newest" ${sort === "newest" ? "selected" : ""}>时间从新到旧</option>
@@ -146,7 +155,7 @@ function renderVenue(venue) {
               <option value="cited" ${sort === "cited" ? "selected" : ""}>引用数优先</option>
             </select>
           </label>
-          <label>年份趋势<input disabled value="${Object.entries(venue.yearly).map(([year, count]) => `${year}:${count}`).join("  ")}" /></label>
+          <label>年份趋势<input disabled value="${escapeHtml(Object.entries(venue.yearly).map(([year, count]) => `${year}:${count}`).join("  "))}" /></label>
         </div>
         <div class="articles">
           ${papers.length ? papers.map(renderArticle).join("") : '<div class="empty">当前检索没有匹配文章</div>'}
@@ -159,23 +168,23 @@ function renderVenue(venue) {
 function renderArticle(paper) {
   const authors = paper.authors.length ? paper.authors.join(", ") : "作者信息暂缺";
   const title = shownTitle(paper);
-  const subtitle = state.titleLang === "zh" && paper.titleZh && paper.titleZh !== paper.title ? `<div class="originalTitle">${paper.title}</div>` : "";
+  const subtitle = state.titleLang === "zh" && paper.titleZh && paper.titleZh !== paper.title ? `<div class="originalTitle">${escapeHtml(paper.title)}</div>` : "";
   return `
     <article class="article">
       <div class="articleTop">
-        <h4>${title}</h4>
-        <a href="${paper.url}" target="_blank" rel="noreferrer">DOI/来源</a>
+        <h4>${escapeHtml(title)}</h4>
+        <a href="${escapeHtml(paper.url)}" target="_blank" rel="noreferrer">DOI/来源</a>
       </div>
       ${subtitle}
       <div class="articleMeta">
-        <span>${paper.date}</span>
-        <span>${authors}</span>
-        <span>${paper.source}</span>
-        <span>引用 ${paper.citedBy}</span>
+        <span>${escapeHtml(paper.date)}</span>
+        <span>${escapeHtml(authors)}</span>
+        <span>${escapeHtml(paper.source)}</span>
+        <span>引用 ${escapeHtml(paper.citedBy)}</span>
       </div>
-      <p>${paper.abstract}</p>
+      <p>${escapeHtml(paper.abstract)}</p>
       <div class="keywords">
-        ${paper.keywords.length ? paper.keywords.map((keyword) => `<span class="badge">${keyword}</span>`).join("") : '<span class="badge">credential</span>'}
+        ${paper.keywords.length ? paper.keywords.map((keyword) => `<span class="badge">${escapeHtml(keyword)}</span>`).join("") : '<span class="badge">credential</span>'}
       </div>
     </article>
   `;

@@ -17,6 +17,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "papers.json"
+TRANSLATIONS = ROOT / "data" / "title_translations.json"
 OPENALEX = "https://api.openalex.org/works"
 CROSSREF = "https://api.crossref.org/works"
 DBLP = "https://dblp.org/search/publ/api"
@@ -329,6 +330,15 @@ CANDIDATE_VENUE = {
 }
 
 
+def load_title_translations() -> dict[str, str]:
+    if not TRANSLATIONS.exists():
+        return {}
+    return json.loads(TRANSLATIONS.read_text(encoding="utf-8"))
+
+
+TITLE_TRANSLATIONS = load_title_translations()
+
+
 def norm(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
 
@@ -358,6 +368,8 @@ def concepts_to_keywords(work: dict[str, Any], text: str) -> list[str]:
 
 
 def translate_title(title: str) -> str:
+    if title in TITLE_TRANSLATIONS:
+        return TITLE_TRANSLATIONS[title]
     replacements = [
         ("Post-Quantum", "后量子"),
         ("Zero-Knowledge", "零知识"),
