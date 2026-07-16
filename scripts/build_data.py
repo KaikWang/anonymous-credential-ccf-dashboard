@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import time
 from collections import defaultdict
@@ -18,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "papers.json"
 OPENALEX = "https://api.openalex.org/works"
 CROSSREF = "https://api.crossref.org/works"
+DBLP = "https://dblp.org/search/publ/api"
 FROM_DATE = "2024-01-01"
 TO_DATE = "2026-07-16"
 
@@ -25,11 +27,25 @@ KEYWORDS = [
     "anonymous credential",
     "anonymous credentials",
     "attribute-based credential",
+    "attribute based credential",
     "privacy-preserving credential",
+    "privacy preserving credential",
     "selective disclosure credential",
+    "selective disclosure credentials",
     "zero-knowledge credential",
+    "zero knowledge credential",
     "revocable anonymous credential",
     "anonymous authentication",
+    "verifiable credential privacy",
+    "verifiable credentials privacy",
+    "verifiable credential selective disclosure",
+    "decentralized credential privacy",
+    "unlinkable credential",
+    "traceable anonymous credential",
+    "issuer hiding anonymous credential",
+    "anonymous authorization credential",
+    "credential revocation privacy",
+    "BBS signature credential",
 ]
 
 VENUES = [
@@ -40,6 +56,7 @@ VENUES = [
         "type": "journal",
         "ccfLevel": "A+",
         "aliases": ["ieee transactions on dependable and secure computing"],
+        "aliases": ["ieee transactions on dependable and secure computing", "ieee trans. dependable secur. comput.", "ieee trans dependable secur comput"],
     },
     {
         "id": "tifs",
@@ -47,7 +64,7 @@ VENUES = [
         "short": "TIFS",
         "type": "journal",
         "ccfLevel": "A+",
-        "aliases": ["ieee transactions on information forensics and security"],
+        "aliases": ["ieee transactions on information forensics and security", "ieee trans. inf. forensics secur.", "ieee trans inf forensics secur"],
     },
     {
         "id": "joc",
@@ -55,7 +72,7 @@ VENUES = [
         "short": "J. Cryptology",
         "type": "journal",
         "ccfLevel": "A+",
-        "aliases": ["journal of cryptology"],
+        "aliases": ["journal of cryptology", "j. cryptol.", "j cryptol"],
     },
     {
         "id": "ccs",
@@ -63,7 +80,7 @@ VENUES = [
         "short": "CCS",
         "type": "conference",
         "ccfLevel": "A+",
-        "aliases": ["computer and communications security", "ccs"],
+        "aliases": ["acm conference on computer and communications security", "computer and communications security"],
     },
     {
         "id": "eurocrypt",
@@ -79,7 +96,7 @@ VENUES = [
         "short": "S&P",
         "type": "conference",
         "ccfLevel": "A+",
-        "aliases": ["ieee symposium on security and privacy", "security and privacy"],
+        "aliases": ["ieee symposium on security and privacy"],
     },
     {
         "id": "crypto",
@@ -87,7 +104,7 @@ VENUES = [
         "short": "CRYPTO",
         "type": "conference",
         "ccfLevel": "A+",
-        "aliases": ["crypto", "international cryptology conference"],
+        "aliases": ["international cryptology conference", "advances in cryptology crypto"],
     },
     {
         "id": "usenix",
@@ -111,7 +128,7 @@ VENUES = [
         "short": "ASIACRYPT",
         "type": "conference",
         "ccfLevel": "A+",
-        "aliases": ["asiacrypt", "theory and application of cryptology and information security"],
+        "aliases": ["asiacrypt", "advances in cryptology asiacrypt", "theory and application of cryptology and information security"],
     },
     {
         "id": "tops",
@@ -119,7 +136,7 @@ VENUES = [
         "short": "TOPS",
         "type": "journal",
         "ccfLevel": "A",
-        "aliases": ["acm transactions on privacy and security"],
+        "aliases": ["acm transactions on privacy and security", "acm trans. priv. secur.", "acm trans priv secur", "tops"],
     },
     {
         "id": "cose",
@@ -127,7 +144,7 @@ VENUES = [
         "short": "Computers & Security",
         "type": "journal",
         "ccfLevel": "A",
-        "aliases": ["computers & security", "computers and security"],
+        "aliases": ["computers & security", "computers and security", "comput. secur.", "comput secur"],
     },
     {
         "id": "dcc",
@@ -135,7 +152,7 @@ VENUES = [
         "short": "DCC",
         "type": "journal",
         "ccfLevel": "A",
-        "aliases": ["designs, codes and cryptography", "designs codes and cryptography"],
+        "aliases": ["designs, codes and cryptography", "designs codes and cryptography", "des. codes cryptogr.", "des codes cryptogr"],
     },
     {
         "id": "jcs",
@@ -143,7 +160,7 @@ VENUES = [
         "short": "JCS",
         "type": "journal",
         "ccfLevel": "A",
-        "aliases": ["journal of computer security"],
+        "aliases": ["journal of computer security", "j. comput. secur.", "j comput secur"],
     },
     {
         "id": "acsac",
@@ -191,7 +208,7 @@ VENUES = [
         "short": "PKC",
         "type": "conference",
         "ccfLevel": "C/CCF B conf",
-        "aliases": ["practice and theory in public key cryptography", "public key cryptography", "pkc"],
+        "aliases": ["practice and theory in public key cryptography", "public key cryptography"],
     },
     {
         "id": "tcc",
@@ -199,9 +216,18 @@ VENUES = [
         "short": "TCC",
         "type": "conference",
         "ccfLevel": "C/CCF B conf",
-        "aliases": ["theory of cryptography conference", "tcc"],
+        "aliases": ["theory of cryptography conference"],
     },
 ]
+
+CANDIDATE_VENUE = {
+    "id": "iacr-cic-candidate",
+    "name": "IACR Communications in Cryptology / CCF Cryptology Candidate",
+    "short": "IACR CiC",
+    "type": "conference",
+    "ccfLevel": "候选待确认",
+    "aliases": ["iacr communications in cryptology"],
+}
 
 
 def norm(value: str) -> str:
@@ -246,7 +272,7 @@ def venue_for(work: dict[str, Any]) -> dict[str, Any] | None:
         if src.get("display_name"):
             candidates.append(src["display_name"])
     joined = " | ".join(norm(item) for item in candidates)
-    for venue in VENUES:
+    for venue in [*VENUES, CANDIDATE_VENUE]:
         if any(norm(alias) in joined for alias in venue["aliases"]):
             return venue
     return None
@@ -321,22 +347,40 @@ def crossref_venue_for(item: dict[str, Any]) -> dict[str, Any] | None:
     if event.get("name"):
         candidates.append(event["name"])
     joined = " | ".join(norm(item) for item in candidates)
-    for venue in VENUES:
+    for venue in [*VENUES, CANDIDATE_VENUE]:
         if any(norm(alias) in joined for alias in venue["aliases"]):
             return venue
+    if any(norm(alias) in joined for alias in CANDIDATE_VENUE["aliases"]) and crossref_related(item):
+        return CANDIDATE_VENUE
     return None
 
 
 def crossref_related(item: dict[str, Any]) -> bool:
     title = " ".join(item.get("title") or [])
     abstract = re.sub(r"<[^>]+>", " ", item.get("abstract") or "")
-    refs = " ".join((ref.get("article-title") or ref.get("unstructured") or "") for ref in item.get("reference") or [])
-    normalized = norm(f"{title} {abstract} {refs}")
+    normalized = norm(f"{title} {abstract}")
     if any(norm(keyword) in normalized for keyword in KEYWORDS):
         return True
-    return "credential" in normalized and any(
+    credential_terms = ["credential", "credentials", "certificate", "certificates"]
+    privacy_terms = [
+        "anonymous",
+        "privacy preserving",
+        "privacy",
+        "selective disclosure",
+        "zero knowledge",
+        "unlinkable",
+        "revocation",
+        "revocable",
+        "traceable",
+        "issuer hiding",
+        "attribute based",
+        "verifiable",
+        "decentralized identity",
+        "bbs",
+    ]
+    return any(term in normalized for term in credential_terms) and any(
         marker in normalized
-        for marker in ["anonymous", "privacy preserving", "selective disclosure", "zero knowledge", "unlinkable", "revocation"]
+        for marker in privacy_terms
     )
 
 
@@ -355,13 +399,117 @@ def fetch_crossref() -> list[dict[str, Any]]:
                 "rows": 100,
                 "mailto": "anonymous-credential-dashboard@example.com",
             }
-            response = session.get(CROSSREF, params=params, timeout=30)
-            response.raise_for_status()
+            response = None
+            for attempt in range(3):
+                try:
+                    response = session.get(CROSSREF, params=params, timeout=30)
+                    if response.status_code in {429, 500, 502, 503, 504}:
+                        time.sleep(3 + attempt * 5)
+                        continue
+                    break
+                except requests.RequestException:
+                    time.sleep(3 + attempt * 5)
+            if response is None:
+                continue
+            try:
+                response.raise_for_status()
+            except requests.RequestException:
+                continue
             for item in response.json().get("message", {}).get("items", []):
                 if crossref_related(item) and crossref_venue_for(item):
                     key = item.get("DOI") or item.get("URL") or " ".join(item.get("title") or [])
                     items[key] = item
             time.sleep(0.2)
+    return list(items.values())
+
+
+def dblp_authors(authors: Any) -> list[str]:
+    if not authors:
+        return []
+    author = authors.get("author") if isinstance(authors, dict) else authors
+    if isinstance(author, str):
+        return [author]
+    if isinstance(author, dict):
+        return [author.get("text", "")]
+    if isinstance(author, list):
+        return [item.get("text", item) if isinstance(item, dict) else item for item in author]
+    return []
+
+
+def dblp_venue_for(info: dict[str, Any]) -> dict[str, Any] | None:
+    joined = norm(" ".join(str(info.get(key, "")) for key in ["venue", "venueShort", "publisher"]))
+    for venue in VENUES:
+        if any(norm(alias) in joined for alias in venue["aliases"]):
+            return venue
+    return None
+
+
+def dblp_related(info: dict[str, Any]) -> bool:
+    normalized = norm(info.get("title") or "")
+    if any(norm(keyword) in normalized for keyword in KEYWORDS):
+        return True
+    return "credential" in normalized and any(
+        marker in normalized
+        for marker in [
+            "anonymous",
+            "privacy",
+            "selective disclosure",
+            "zero knowledge",
+            "unlinkable",
+            "revocation",
+            "revocable",
+            "traceable",
+            "issuer hiding",
+            "attribute based",
+            "verifiable",
+            "bbs",
+        ]
+    )
+
+
+def fetch_dblp() -> list[dict[str, Any]]:
+    session = requests.Session()
+    items: dict[str, dict[str, Any]] = {}
+    dblp_keywords = [
+        "anonymous credential",
+        "verifiable credential privacy",
+        "selective disclosure credential",
+        "zero knowledge credential",
+        "revocable credential",
+        "attribute based credential",
+        "unlinkable credential",
+        "anonymous authentication credential",
+    ]
+    for keyword in dblp_keywords:
+        params = {"q": keyword, "format": "json", "h": 100}
+        response = None
+        for attempt in range(2):
+            try:
+                response = session.get(DBLP, params=params, timeout=45)
+            except requests.RequestException:
+                time.sleep(5 + attempt * 10)
+                continue
+            if response.status_code != 429:
+                break
+            time.sleep(8 + attempt * 12)
+        if response is None:
+            continue
+        if response.status_code == 429:
+            continue
+        response.raise_for_status()
+        hits = response.json().get("result", {}).get("hits", {}).get("hit", [])
+        if isinstance(hits, dict):
+            hits = [hits]
+        for hit in hits:
+            info = hit.get("info") or {}
+            year = int(info.get("year", 0) or 0)
+            if year < 2024 or year > 2026:
+                continue
+            if dblp_related(info) and dblp_venue_for(info):
+                key = (info.get("doi") or info.get("url") or info.get("title") or "").lower()
+                if key:
+                    items[key] = info
+        time.sleep(2)
     return list(items.values())
 
 
@@ -428,23 +576,76 @@ def format_crossref(item: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def format_dblp(info: dict[str, Any]) -> dict[str, Any]:
+    venue = dblp_venue_for(info)
+    assert venue
+    doi = info.get("doi")
+    year = int(info.get("year", 0) or 0) or None
+    url = info.get("ee") or info.get("url") or (f"https://doi.org/{doi}" if doi else "")
+    return {
+        "id": doi or info.get("url") or info.get("title"),
+        "title": info.get("title") or "Untitled",
+        "authors": [author for author in dblp_authors(info.get("authors")) if author][:12],
+        "year": year,
+        "date": f"{year}-01-01" if year else "",
+        "venueId": venue["id"],
+        "venue": venue["name"],
+        "venueShort": venue["short"],
+        "ccfLevel": venue["ccfLevel"],
+        "type": venue["type"],
+        "abstract": "DBLP does not provide abstracts for this record; use the DOI/source link for publisher details.",
+        "keywords": concepts_to_keywords({"concepts": []}, info.get("title") or ""),
+        "doi": doi,
+        "url": url,
+        "citedBy": 0,
+        "source": "DBLP",
+    }
+
+
 def main() -> None:
-    data_source = "OpenAlex"
+    data_source = []
+    papers = []
     try:
         raw = fetch_openalex()
-        papers = [format_work(work) for work in raw]
+        papers.extend(format_work(work) for work in raw)
+        data_source.append("OpenAlex")
     except requests.HTTPError as exc:
         if exc.response is None or exc.response.status_code != 429:
             raise
-        data_source = "Crossref"
-        raw = fetch_crossref()
-        papers = [format_crossref(item) for item in raw]
+    except requests.RequestException:
+        pass
+    raw_crossref = fetch_crossref()
+    papers.extend(format_crossref(item) for item in raw_crossref)
+    data_source.append("Crossref")
+    if os.environ.get("INCLUDE_DBLP") == "1":
+        try:
+            raw_dblp = fetch_dblp()
+        except requests.RequestException:
+            raw_dblp = []
+        if raw_dblp:
+            papers.extend(format_dblp(item) for item in raw_dblp)
+            data_source.append("DBLP")
+    deduped = {}
+    for paper in papers:
+        key = (paper.get("doi") or norm(paper["title"])).lower()
+        existing = deduped.get(key)
+        if not existing:
+            deduped[key] = paper
+            continue
+        if existing["abstract"].startswith(("Crossref did not", "DBLP does not")) and not paper["abstract"].startswith(("Crossref did not", "DBLP does not")):
+            deduped[key] = {**paper, "source": f"{existing['source']} + {paper['source']}"}
+        elif paper["source"] not in existing["source"]:
+            existing["source"] = f"{existing['source']} + {paper['source']}"
+            if not existing.get("doi") and paper.get("doi"):
+                existing["doi"] = paper["doi"]
+                existing["url"] = paper["url"]
+    papers = list(deduped.values())
     papers = sorted(papers, key=lambda item: (item["venueShort"], item["date"], item["title"]))
     by_venue = defaultdict(list)
     for paper in papers:
         by_venue[paper["venueId"]].append(paper)
     active_venues = []
-    for venue in VENUES:
+    for venue in [*VENUES, CANDIDATE_VENUE]:
         items = by_venue.get(venue["id"], [])
         if not items:
             continue
@@ -467,7 +668,7 @@ def main() -> None:
                 "range": {"from": FROM_DATE, "to": TO_DATE},
                 "keywords": KEYWORDS,
                 "ccfSource": "/home/wkk/CCF_rank/Rank.pdf",
-                "paperSource": data_source,
+                "paperSource": " + ".join(data_source),
                 "venues": active_venues,
                 "papers": papers,
             },

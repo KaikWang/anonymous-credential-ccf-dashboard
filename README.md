@@ -17,3 +17,11 @@ python3 -m http.server 4173
 ```
 
 打开 `http://localhost:4173`。
+
+如需额外尝试 DBLP 补充标题数据，可运行：
+
+```bash
+INCLUDE_DBLP=1 python3 scripts/build_data.py
+```
+
+DBLP 在部分网络环境下可能限流或 SSL 失败，因此默认关闭。

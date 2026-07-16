@@ -8,15 +8,47 @@
     "anonymous credential",
     "anonymous credentials",
     "attribute-based credential",
+    "attribute based credential",
     "privacy-preserving credential",
+    "privacy preserving credential",
     "selective disclosure credential",
+    "selective disclosure credentials",
     "zero-knowledge credential",
+    "zero knowledge credential",
     "revocable anonymous credential",
-    "anonymous authentication"
+    "anonymous authentication",
+    "verifiable credential privacy",
+    "verifiable credentials privacy",
+    "verifiable credential selective disclosure",
+    "decentralized credential privacy",
+    "unlinkable credential",
+    "traceable anonymous credential",
+    "issuer hiding anonymous credential",
+    "anonymous authorization credential",
+    "credential revocation privacy",
+    "BBS signature credential"
   ],
   "ccfSource": "/home/wkk/CCF_rank/Rank.pdf",
   "paperSource": "Crossref",
   "venues": [
+    {
+      "id": "tdsc",
+      "name": "IEEE Transactions on Dependable and Secure Computing",
+      "short": "TDSC",
+      "type": "journal",
+      "ccfLevel": "A+",
+      "aliases": [
+        "ieee transactions on dependable and secure computing",
+        "ieee trans. dependable secur. comput.",
+        "ieee trans dependable secur comput"
+      ],
+      "count": 13,
+      "yearly": {
+        "2024": 4,
+        "2025": 3,
+        "2026": 6
+      }
+    },
     {
       "id": "tifs",
       "name": "IEEE Transactions on Information Forensics and Security",
@@ -24,30 +56,15 @@
       "type": "journal",
       "ccfLevel": "A+",
       "aliases": [
-        "ieee transactions on information forensics and security"
+        "ieee transactions on information forensics and security",
+        "ieee trans. inf. forensics secur.",
+        "ieee trans inf forensics secur"
       ],
-      "count": 12,
+      "count": 13,
       "yearly": {
         "2024": 1,
-        "2025": 6,
+        "2025": 7,
         "2026": 5
-      }
-    },
-    {
-      "id": "crypto",
-      "name": "International Cryptology Conference",
-      "short": "CRYPTO",
-      "type": "conference",
-      "ccfLevel": "A+",
-      "aliases": [
-        "crypto",
-        "international cryptology conference"
-      ],
-      "count": 11,
-      "yearly": {
-        "2024": 2,
-        "2025": 5,
-        "2026": 4
       }
     },
     {
@@ -57,29 +74,28 @@
       "type": "conference",
       "ccfLevel": "A+",
       "aliases": [
-        "computer and communications security",
-        "ccs"
+        "acm conference on computer and communications security",
+        "computer and communications security"
       ],
-      "count": 9,
+      "count": 7,
       "yearly": {
-        "2024": 5,
-        "2025": 4
+        "2024": 4,
+        "2025": 3
       }
     },
     {
-      "id": "tdsc",
-      "name": "IEEE Transactions on Dependable and Secure Computing",
-      "short": "TDSC",
-      "type": "journal",
-      "ccfLevel": "A+",
+      "id": "iacr-cic-candidate",
+      "name": "IACR Communications in Cryptology / CCF Cryptology Candidate",
+      "short": "IACR CiC",
+      "type": "conference",
+      "ccfLevel": "候选待确认",
       "aliases": [
-        "ieee transactions on dependable and secure computing"
+        "iacr communications in cryptology"
       ],
-      "count": 9,
+      "count": 4,
       "yearly": {
-        "2024": 3,
-        "2025": 2,
-        "2026": 4
+        "2025": 1,
+        "2026": 3
       }
     },
     {
@@ -89,14 +105,28 @@
       "type": "conference",
       "ccfLevel": "A+",
       "aliases": [
-        "ieee symposium on security and privacy",
-        "security and privacy"
+        "ieee symposium on security and privacy"
       ],
-      "count": 8,
+      "count": 4,
       "yearly": {
-        "2024": 3,
         "2025": 3,
-        "2026": 2
+        "2026": 1
+      }
+    },
+    {
+      "id": "ndss",
+      "name": "Network and Distributed System Security Symposium",
+      "short": "NDSS",
+      "type": "conference",
+      "ccfLevel": "A+",
+      "aliases": [
+        "network and distributed system security symposium",
+        "ndss"
+      ],
+      "count": 3,
+      "yearly": {
+        "2024": 2,
+        "2026": 1
       }
     },
     {
@@ -112,21 +142,6 @@
       "count": 2,
       "yearly": {
         "2025": 2
-      }
-    },
-    {
-      "id": "ndss",
-      "name": "Network and Distributed System Security Symposium",
-      "short": "NDSS",
-      "type": "conference",
-      "ccfLevel": "A+",
-      "aliases": [
-        "network and distributed system security symposium",
-        "ndss"
-      ],
-      "count": 2,
-      "yearly": {
-        "2024": 2
       }
     }
   ],
@@ -208,28 +223,6 @@
       "source": "Crossref"
     },
     {
-      "id": "10.1145/3634737.3657004",
-      "title": "Delegating FIDO Credentials Using Single-use ECDSA Signatures",
-      "authors": [
-        "Wei-Zhu Yeoh",
-        "Lucjan Hanzlik",
-        "Oliver Valta"
-      ],
-      "year": 2024,
-      "date": "2024-07-01",
-      "venueId": "ccs",
-      "venue": "ACM Conference on Computer and Communications Security",
-      "venueShort": "CCS",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
-      "doi": "10.1145/3634737.3657004",
-      "url": "https://doi.org/10.1145/3634737.3657004",
-      "citedBy": 0,
-      "source": "Crossref"
-    },
-    {
       "id": "10.1145/3634737.3659427",
       "title": "POSTER: Addressing the Privacy by Use Challenges in Verifiable Credential based Digital Wallets",
       "authors": [
@@ -308,27 +301,6 @@
       "source": "Crossref"
     },
     {
-      "id": "10.1109/iccsp64183.2025.11089370",
-      "title": "Enhancing Student Credential Security: Integrating Hierarchical Merkle Trees with Multi-Factor Authentication in Blockchain",
-      "authors": [
-        "Sivakavinesh N",
-        "K. Yuvaraj"
-      ],
-      "year": 2025,
-      "date": "2025-06-05",
-      "venueId": "ccs",
-      "venue": "ACM Conference on Computer and Communications Security",
-      "venueShort": "CCS",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
-      "doi": "10.1109/iccsp64183.2025.11089370",
-      "url": "https://doi.org/10.1109/iccsp64183.2025.11089370",
-      "citedBy": 1,
-      "source": "Crossref"
-    },
-    {
       "id": "10.1145/3733820.3764678",
       "title": "Post-Quantum Issuer-Hiding Anonymous Credential Scheme",
       "authors": [
@@ -344,7 +316,8 @@
       "type": "conference",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
       "keywords": [
-        "anonymous credential"
+        "anonymous credential",
+        "issuer hiding anonymous credential"
       ],
       "doi": "10.1145/3733820.3764678",
       "url": "https://doi.org/10.1145/3733820.3764678",
@@ -401,121 +374,6 @@
       "source": "Crossref"
     },
     {
-      "id": "10.1515/jmc-2023-0026",
-      "title": "mR\n                    <sub>LWE</sub>\n                    -CP-ABE: A revocable CP-ABE for post-quantum cryptography",
-      "authors": [
-        "Marco Cianfriglia",
-        "Elia Onofri",
-        "Marco Pedicini"
-      ],
-      "year": 2024,
-      "date": "2024-01-01",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Abstract \n                   \n                    We address the problem of user fast revocation in the lattice-based Ciphertext Policy Attribute-Based Encryption (CP-ABE) by extending the scheme originally introduced by Zhang and Zhang [Zhang J, Zhang Z.\n                     A ciphertext policy attribute-based encryption scheme without pairings \n                    . In: International Conference on Information Security and Cryptology. Springer; 2011. p. 324–40. doi:\n                     https://doi.org/10.1007/978-3-642-34704-7_23 \n                    .]. While a lot of work exists on the construction of revocable schemes for CP-ABE based on pairings, works based on lattices are not so common, and – to the best of our knowledge – we introduce the first server-aided revocation scheme in a lattice-based CP-ABE scheme, hence being embedded in a post-quantum secure environment. In particular, we rely on semi-trusted “mediators” to provide a multi-step decryption capable of handling mediation without re-encryption. We comment on the scheme and its application, and we provide performance experiments on a prototype implementation in the Attribute-Based Encryption spin-off library of Palisade to evaluate the overhead compared with the original scheme.",
-      "keywords": [],
-      "doi": "10.1515/jmc-2023-0026",
-      "url": "https://doi.org/10.1515/jmc-2023-0026",
-      "citedBy": 3,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1109/icbc59979.2024.10634387",
-      "title": "An Untraceable Credential Revocation Approach Based on a Novel Merkle Tree Accumulator",
-      "authors": [
-        "Nacereddine Sitouah",
-        "Francesco Bruschi",
-        "Francesco Lorenzo Pallotta",
-        "Riccardo Mencucci",
-        "Donatella Sciuto"
-      ],
-      "year": 2024,
-      "date": "2024-05-27",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
-      "doi": "10.1109/icbc59979.2024.10634387",
-      "url": "https://doi.org/10.1109/icbc59979.2024.10634387",
-      "citedBy": 7,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1145/3723890.3723914",
-      "title": "A secure D2D anonymous authentication and key agreement protocol for IoT",
-      "authors": [
-        "Yiming Guo",
-        "Xiangyang Wang"
-      ],
-      "year": 2025,
-      "date": "2025-01-17",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [
-        "anonymous authentication"
-      ],
-      "doi": "10.1145/3723890.3723914",
-      "url": "https://doi.org/10.1145/3723890.3723914",
-      "citedBy": 2,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.3390/cryptography9010008",
-      "title": "On Advances of Anonymous Credentials—From Traditional to Post-Quantum",
-      "authors": [
-        "Madusha Chathurangi",
-        "Qinyi Li",
-        "Ernest Foo"
-      ],
-      "year": 2025,
-      "date": "2025-01-26",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Anonymous credential (AC) systems are privacy-preserving authentication mech-anisms that allow users to prove that they have valid credentials anonymously. These systems provide a powerful tool for several practical applications, such as anonymous pay-ment systems in e-commerce, preserving robust privacy protection for users. Most existing AC systems are constructed using traditional number-theoretic approaches, making them insecure under quantum attacks. With four decades of research in anonymous credential systems, there is a need for a comprehensive review that identifies the design structures of AC systems, organizes the research trends, and highlights unaddressed gaps for the future development of AC, especially bringing AC to post-quantum cryptography. This work is a complete study describing AC systems, as well as their architecture, components, security, and performance. Additionally, real-world implementations of various applications are identified, analyzed, and compared according to the design structure. Lastly, the challenges hindering the shift toward the quantumly secure lattice-based AC designs are discussed.",
-      "keywords": [
-        "anonymous credential",
-        "anonymous credentials"
-      ],
-      "doi": "10.3390/cryptography9010008",
-      "url": "https://doi.org/10.3390/cryptography9010008",
-      "citedBy": 4,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1109/netcrypt65877.2025.11102672",
-      "title": "Post-Quantum Anonymous and Authenticated Feedback System Using Zero-Knowledge Proofs",
-      "authors": [
-        "Aditi Rai",
-        "Vijay Kumar Yadav"
-      ],
-      "year": 2025,
-      "date": "2025-05-29",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
-      "doi": "10.1109/netcrypt65877.2025.11102672",
-      "url": "https://doi.org/10.1109/netcrypt65877.2025.11102672",
-      "citedBy": 0,
-      "source": "Crossref"
-    },
-    {
       "id": "10.62056/aey7n59p1",
       "title": "Keyed-Verification Anonymous Credentials with Highly Efficient Partial Disclosure",
       "authors": [
@@ -529,10 +387,10 @@
       ],
       "year": 2025,
       "date": "2025-10-06",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
+      "venueId": "iacr-cic-candidate",
+      "venue": "IACR Communications in Cryptology / CCF Cryptology Candidate",
+      "venueShort": "IACR CiC",
+      "ccfLevel": "候选待确认",
       "type": "conference",
       "abstract": "An anonymous credential (AC) system with partial disclosure allows users to prove possession of a credential issued by an issuer while selectively disclosing a subset of their attributes to a verifier in a privacy-preserving manner. In keyed-verification AC (KVAC) systems, the issuer and verifier share a secret key. Existing KVAC schemes rely on computationally expensive zero-knowledge proofs during credential presentation, with the presentation size growing linearly with the number of attributes. In this work, we propose two highly efficient KVAC constructions that eliminate the need for zero-knowledge proofs during the credential presentation and achieve constant-size presentations. \n               Our first construction adapts the approach of Fuchsbauer, Hanser and Slamanig (JoC'19), which achieved constant-size credential presentation in a publicly verifiable setting using their proposed structure-preserving signatures on equivalence classes (SPS-EQ) and set commitment schemes, to the KVAC setting. We introduce structure-preserving message authentication codes on equivalence classes (SP-MAC-EQ) and designated-verifier set commitments (DVSC), resulting in a KVAC system with constant-size credentials (2 group elements) and presentations (5 group elements). To avoid the bilinear groups and pairing operations required by SP-MAC-EQ, our second construction uses a homomorphic MAC with a simplified DVSC. While this sacrifices constant-size credentials (n+2 group elements, where n is the number of attributes), it retains constant-size presentations (2 group elements) in a pairingless setting. \n               We formally prove the security of both constructions and provide open-source implementation results demonstrating their practicality. We extensively benchmarked our KVAC protocols and, additionally, bechmarked the efficiency of our SP-MAC-EQ scheme against the original SPS-EQ scheme, showcasing significant performance improvements.",
       "keywords": [
@@ -542,31 +400,6 @@
       "doi": "10.62056/aey7n59p1",
       "url": "https://doi.org/10.62056/aey7n59p1",
       "citedBy": 2,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.3390/cryptography10010001",
-      "title": "DLR-Auth: A Decentralized Lightweight and Revocable Authentication Framework for the Industrial Internet of Things",
-      "authors": [
-        "Yijia Dai",
-        "Yitong Li",
-        "Ye Yuan",
-        "Xianwei Gao",
-        "Cong Bian",
-        "Meici Liu"
-      ],
-      "year": 2025,
-      "date": "2025-12-20",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "The integration of operational technology (OT) and information technology (IT) within the Industrial Internet of Things (IIoT) has posed prominent security challenges for resource-constrained devices. Existing authentication architectures often suffer from critical vulnerabilities: one is their reliance on centralized trusted third parties, which creates single points of failure; the other is their use of static credentials like biometrics, which pose severe privacy risks if compromised. To address these limitations, this paper proposes DLR-Auth, which combines chaotic synchronization of semiconductor superlattice physically unclonable functions (SSL-PUFs) with Shamir’s secret sharing (SSS) to enable decentralized registration and revocable templates. Notably, DLR-Auth is a two-party authentication framework that removes the need for a separate online registration authority that operates directly between a user device (UDi) and a server (S). In our setting, the server S still acts as the central relying party and hardware authority embedding the matched SSL-PUF module. The protocol also includes an efficient multi-access mechanism optimized for high-frequency interactions. Formal security analysis with the Real-or-Random (ROR) model proves the semantic security of the session key, while performance evaluations demonstrate that DLR-Auth has significant advantages in computational and communication efficiency. DLR-Auth thus offers a robust, scalable, lightweight solution for next-generation secure IIoT systems.",
-      "keywords": [],
-      "doi": "10.3390/cryptography10010001",
-      "url": "https://doi.org/10.3390/cryptography10010001",
-      "citedBy": 0,
       "source": "Crossref"
     },
     {
@@ -580,15 +413,16 @@
       ],
       "year": 2026,
       "date": "2026-01-08",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
+      "venueId": "iacr-cic-candidate",
+      "venue": "IACR Communications in Cryptology / CCF Cryptology Candidate",
+      "venueShort": "IACR CiC",
+      "ccfLevel": "候选待确认",
       "type": "conference",
       "abstract": "Traceable Anonymous Credentials (TACs) are an important extension of Anonymous Credentials (ACs).  TAC systems protect user privacy during credential verifications while also allowing for the de-anonymization of credentials in cases of misbehavior. Although TACs have been studied with several constructions based on number-theoretic assumptions, the formal security definitions of credential tracing and efficient constructions with post-quantum security remain absent. This work addresses both gaps by presenting the first formalization of TACs and the first post-quantum construction based on module lattices. We design a new trapdoor for a lattice-based commitment, which allows partial recovery of commitment randomness. We integrate our trapdoor commitment into the state-of-the-art lattice-based AC system by Jeudy et al. (Crypto 2023) to derive our efficient TAC system.",
       "keywords": [
         "anonymous credential",
-        "anonymous credentials"
+        "anonymous credentials",
+        "traceable anonymous credential"
       ],
       "doi": "10.62056/ak5wl8n4e",
       "url": "https://doi.org/10.62056/ak5wl8n4e",
@@ -604,10 +438,10 @@
       ],
       "year": 2026,
       "date": "2026-05-04",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
+      "venueId": "iacr-cic-candidate",
+      "venue": "IACR Communications in Cryptology / CCF Cryptology Candidate",
+      "venueShort": "IACR CiC",
+      "ccfLevel": "候选待确认",
       "type": "conference",
       "abstract": "Anonymous digital credentials allow a user to prove possession of an attribute that has been asserted by an identity issuer without the user revealing any extra information about themselves.  For example, a user who has received a digital passport credential can prove their “age is\n                     \n                       \n                         &gt; \n                         18 \n                       \n                     \n                    ” without revealing any other attributes such as their name or date of birth.\n                   \n                   Despite their clear application to privacy-preserving authentication, anonymous credential schemes have been difficult to deploy at scale.  Part of the difficulty arises because schemes in the literature, such as BBS+, use new cryptographic primitives that require system-wide changes to existing issuer infrastructure.  In addition,  issuers often require digital identity credentials to be device-bound by incorporating the device’s secure element into the presentation flow.  As a result, schemes like BBS+ require updates to the hardware on every user's device. \n                   We propose new ZK techniques which enable the construction of an anonymous credential scheme for the legacy Elliptic Curve Digital Signature Algorithm (ECDSA) signature scheme.  By adding efficient ZK arguments for statements about SHA-256 and document parsing for ISO-standardized identity formats, we construct the first ZK proof of posession of a credential that can be deployed without changing any issuer processes, without changes to mobile devices, and without requiring non-standard cryptographic assumptions.  Furthermore, our proof system itself only relies     on SHA-256 as its complexity assumption. \n                   Producing ZK proofs about ECDSA signatures has been a bottleneck for other ZK proof systems because standardized curves such as P256 use finite fields which do not support efficient number theoretic transforms.  We overcome this bottleneck by designing a ZK proof system around sumcheck and the Ligero argument system, by designing efficient methods for Reed-Solomon encoding over the required fields, and by designing specialized circuits for ECDSA. \n                   \n                    Our proofs for ECDSA can be generated in as little as\n                     \n                       \n                         ≈ \n                         20 \n                       \n                     \n                    ms.  When incorporated into a fully standardized identity protocol such as the ISO MDOC standard, our system  can generate a zero-knowledge proof for the MDOC presentation flow in a few hundred ms on mobile devices. These advantages make our scheme a promising candidate for privacy-preserving digital identity applications.",
       "keywords": [
@@ -628,10 +462,10 @@
       ],
       "year": 2026,
       "date": "2026-05-04",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
+      "venueId": "iacr-cic-candidate",
+      "venue": "IACR Communications in Cryptology / CCF Cryptology Candidate",
+      "venueShort": "IACR CiC",
+      "ccfLevel": "候选待确认",
       "type": "conference",
       "abstract": "We present zkExp (Zero-Knowledge Succinct Exponentiation Proofs), the first zero-knowledge proof system achieving asymptotically efficient bounds for batched exponentiation:\n                     \n                       \n                         \n                           \n                             O \n                           \n                           ~ \n                         \n                         ( \n                         k \n                         ℓ \n                         ) \n                       \n                     \n                    prover time,\n                     \n                       \n                         O \n                         ( \n                         1 \n                         ) \n                       \n                     \n                    verification time, and constant-size (160–256 B) proofs. For statements\n                     \n                       \n                         \n                           y \n                           i \n                         \n                         = \n                         \n                           g \n                           \n                             \n                               x \n                               i \n                             \n                           \n                         \n                       \n                     \n                    (\n                     \n                       \n                         i \n                         = \n                         1 \n                         , \n                         … \n                         , \n                         k \n                       \n                     \n                    ) with private exponents\n                     \n                       \n                         \n                           x \n                           i \n                         \n                       \n                     \n                    , zkExp introduces four innovations to overcome long-standing scalability barriers: (1) trace-based square-and-multiply encoding, (2) lazy sumcheck for exponentiation constraints, (3) hybrid FFT decomposition reducing memory from\n                     \n                       \n                         O \n                         ( \n                         ℓ \n                         ) \n                       \n                     \n                    to\n                     \n                       \n                         O \n                         ( \n                         \n                           \n                             ℓ \n                           \n                         \n                         ) \n                       \n                     \n                    , and (4) sliding-window batching enabling single-proof aggregation via KZG commitments. The protocol is computationally sound under the\n                     \n                       \n                         ( \n                         q \n                         , \n                         ℓ \n                         ) \n                       \n                     \n                    -Generalized Diffie–Hellman Exponent (GDHE) assumption and achieves computational zero-knowledge in the random oracle model. Proofs remain 160–256 B regardless of parameter sizes, with constant verification (3.5 ms). For 4096-bit exponents, prover overhead is\n                     \n                       \n                         16.3 \n                         × \n                       \n                     \n                    (dropping to\n                     \n                       \n                         1.35 \n                         × \n                       \n                     \n                    in 1000-batch settings), while Ethereum verification costs\n                     \n                       \n                         ~ \n                         267 \n                         k \n                       \n                     \n                    gas for 1000 exponentiations,\n                     \n                       \n                         10 \n                         × \n                       \n                     \n                    cheaper than ECDSA, with memory consumption below 1.1 MB. zkExp is the first protocol to match theoretical lower bounds for exponentiation proofs while enabling practical deployment in zero-knowledge rollups, anonymous credentials, and on-chain threshold cryptography.",
       "keywords": [
@@ -640,28 +474,6 @@
       ],
       "doi": "10.62056/ahsg893y6",
       "url": "https://doi.org/10.62056/ahsg893y6",
-      "citedBy": 0,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1109/icbc67748.2026.11575535",
-      "title": "Zero-Knowledge–Enabled Verification of NFT-Issued Skill Certificates",
-      "authors": [
-        "Dmytro Kovalenko",
-        "Dušan Morháč",
-        "Kristián Koštál"
-      ],
-      "year": 2026,
-      "date": "2026-06-01",
-      "venueId": "crypto",
-      "venue": "International Cryptology Conference",
-      "venueShort": "CRYPTO",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
-      "doi": "10.1109/icbc67748.2026.11575535",
-      "url": "https://doi.org/10.1109/icbc67748.2026.11575535",
       "citedBy": 0,
       "source": "Crossref"
     },
@@ -720,85 +532,36 @@
       "source": "Crossref"
     },
     {
-      "id": "10.1002/spy2.364",
-      "title": "Physically secure and privacy‐preserving blockchain enabled authentication scheme for internet of drones",
+      "id": "10.14722/ndss.2026.230213",
+      "title": "CTng: Secure Certificate and Revocation Transparency",
       "authors": [
-        "Jegadeesan Subramani",
-        "Azees Maria",
-        "Arun Sekar Rajasekaran",
-        "Jaime Lloret"
+        "Jie Kong",
+        "Damon James",
+        "Hemi Leibowitz",
+        "Ewa Syta",
+        "Amir Herzberg"
       ],
-      "year": 2024,
-      "date": "2024-01-10",
-      "venueId": "sp",
-      "venue": "IEEE Symposium on Security and Privacy",
-      "venueShort": "S&P",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Abstract  The wide applications of the Internet of Drones (IoD), ranging from package delivery to surveillance, attract the attention of industrialists and academicians. Drones are given the task of obtaining sensitive field information within the flying zone in real‐time. Hence, it is important to tackle the privacy and security issues associated with drones that are employed in these kinds of situations. Also, when the drones move to the new unmanned aerial vehicle (UAV) operator coverage area, the drones are required to execute the authentication process again, which affects the performance of IoD. To overcome the above‐said shortcomings, a physically secure and privacy‐preserving blockchain enabled authentication method is proposed in this paper. The blockchain network permits drones to perform quick re‐authentication by transferring drone authentication codes to the following UAV operators. In the proposed work, the drone does not need to store the secret keys to perform anonymous authentication, and it provides physical security for the drones. When compared to competing techniques, the proposed scheme delivers the needed security features while incurring lower storage, computational, and communication costs.",
-      "keywords": [
-        "anonymous authentication"
-      ],
-      "doi": "10.1002/spy2.364",
-      "url": "https://doi.org/10.1002/spy2.364",
-      "citedBy": 13,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1109/trustcom63139.2024.00035",
-      "title": "Blind Signature Based Anonymous Authentication on Trust for Decentralized Mobile Crowdsourcing",
-      "authors": [
-        "Wei Feng",
-        "Dongyuan Wei",
-        "Qianqian Wang"
-      ],
-      "year": 2024,
-      "date": "2024-12-17",
-      "venueId": "sp",
-      "venue": "IEEE Symposium on Security and Privacy",
-      "venueShort": "S&P",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [
-        "anonymous authentication"
-      ],
-      "doi": "10.1109/trustcom63139.2024.00035",
-      "url": "https://doi.org/10.1109/trustcom63139.2024.00035",
-      "citedBy": 0,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1109/trustcom63139.2024.00086",
-      "title": "VCaDID: Verifiable Credentials with Anonymous Decentralized Identities",
-      "authors": [
-        "Yalan Wang",
-        "Liqun Chen",
-        "Long Meng",
-        "Christopher J.P. Newton"
-      ],
-      "year": 2024,
-      "date": "2024-12-17",
-      "venueId": "sp",
-      "venue": "IEEE Symposium on Security and Privacy",
-      "venueShort": "S&P",
+      "year": 2026,
+      "date": "2026-01-01",
+      "venueId": "ndss",
+      "venue": "Network and Distributed System Security Symposium",
+      "venueShort": "NDSS",
       "ccfLevel": "A+",
       "type": "conference",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
       "keywords": [],
-      "doi": "10.1109/trustcom63139.2024.00086",
-      "url": "https://doi.org/10.1109/trustcom63139.2024.00086",
+      "doi": "10.14722/ndss.2026.230213",
+      "url": "https://doi.org/10.14722/ndss.2026.230213",
       "citedBy": 0,
       "source": "Crossref"
     },
     {
-      "id": "10.1109/sp61157.2025.00093",
-      "title": "Token Weaver: Privacy Preserving and Post-Compromise Secure Attestation",
+      "id": "10.1109/sp61157.2025.00129",
+      "title": "AccuRevoke: Enhancing Certificate Revocation with Distributed Cryptographic Accumulators",
       "authors": [
-        "Cas Cremers",
-        "Gal Horowitz",
-        "Charlie Jacomme",
-        "Eyal Ronen"
+        "Munshi Rejwan Ala Muid",
+        "Taejoong Chung",
+        "Thang Hoang"
       ],
       "year": 2025,
       "date": "2025-05-12",
@@ -809,77 +572,51 @@
       "type": "conference",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
       "keywords": [],
-      "doi": "10.1109/sp61157.2025.00093",
-      "url": "https://doi.org/10.1109/sp61157.2025.00093",
+      "doi": "10.1109/sp61157.2025.00129",
+      "url": "https://doi.org/10.1109/sp61157.2025.00129",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/sp61157.2025.00128",
+      "title": "Clubcards for the WebPKI: Smaller Certificate Revocation Tests in Theory and Practice",
+      "authors": [
+        "John M. Schanck"
+      ],
+      "year": 2025,
+      "date": "2025-05-12",
+      "venueId": "sp",
+      "venue": "IEEE Symposium on Security and Privacy",
+      "venueShort": "S&P",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/sp61157.2025.00128",
+      "url": "https://doi.org/10.1109/sp61157.2025.00128",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/sp61157.2025.00114",
+      "title": "Ring Referral: Efficient Publicly Verifiable Ad hoc Credential Scheme with Issuer and Strong User Anonymity for Decentralized Identity and More",
+      "authors": [
+        "The-Anh Ta",
+        "Xiangyu Hui",
+        "Sid Chi-Kin Chau"
+      ],
+      "year": 2025,
+      "date": "2025-05-12",
+      "venueId": "sp",
+      "venue": "IEEE Symposium on Security and Privacy",
+      "venueShort": "S&P",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/sp61157.2025.00114",
+      "url": "https://doi.org/10.1109/sp61157.2025.00114",
       "citedBy": 2,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1109/eurospw67616.2025.00065",
-      "title": "Towards Privacy-Preserving Revocation of Verifiable Credentials with Time-Flexibility",
-      "authors": [
-        "Francesco Buccafurri",
-        "Carmen Licciardi"
-      ],
-      "year": 2025,
-      "date": "2025-06-30",
-      "venueId": "sp",
-      "venue": "IEEE Symposium on Security and Privacy",
-      "venueShort": "S&P",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
-      "doi": "10.1109/eurospw67616.2025.00065",
-      "url": "https://doi.org/10.1109/eurospw67616.2025.00065",
-      "citedBy": 3,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.1109/trustcom66490.2025.00037",
-      "title": "TrustMFA: A Privacy-Preserving Multi-Factor Authentication Scheme with Anonymous Credential",
-      "authors": [
-        "Wenjun Zhu",
-        "Jianan Hong",
-        "Shiyao Wang",
-        "Kunling Li",
-        "Kun He"
-      ],
-      "year": 2025,
-      "date": "2025-11-14",
-      "venueId": "sp",
-      "venue": "IEEE Symposium on Security and Privacy",
-      "venueShort": "S&P",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [
-        "anonymous credential"
-      ],
-      "doi": "10.1109/trustcom66490.2025.00037",
-      "url": "https://doi.org/10.1109/trustcom66490.2025.00037",
-      "citedBy": 0,
-      "source": "Crossref"
-    },
-    {
-      "id": "10.3390/jcp6010030",
-      "title": "Blockchain-Based Solution for Privacy-Preserving SIM Card Registration",
-      "authors": [
-        "Babe Haiba",
-        "Najat Rafalia"
-      ],
-      "year": 2026,
-      "date": "2026-02-09",
-      "venueId": "sp",
-      "venue": "IEEE Symposium on Security and Privacy",
-      "venueShort": "S&P",
-      "ccfLevel": "A+",
-      "type": "conference",
-      "abstract": "Mandatory SIM card registration, while essential to regulatory oversight and national security, continues to raise significant privacy concerns due to the centralized collection and storage of sensitive user data by Mobile Network Operators (MNOs). This paper introduces a novel framework that combines blockchain technology with Zero-Knowledge Proofs (ZKPs) to enable secure and privacy-preserving identity verification during SIM registration. The proposed system allows users to authenticate their identity attributes without revealing any personal information, effectively minimizing direct data access by MNOs or intermediaries. A smart contract deployed on the blockchain enforces regulatory policies while ensuring the transparency, immutability, and auditability of all registration events. By removing single points of failure and minimizing trust in centralized authorities, this work offers a cryptographically secure and regulation-compliant solution, with scalability supported by its modular design for next-generation digital identity management in telecommunications infrastructures.",
-      "keywords": [],
-      "doi": "10.3390/jcp6010030",
-      "url": "https://doi.org/10.3390/jcp6010030",
-      "citedBy": 0,
       "source": "Crossref"
     },
     {
@@ -952,6 +689,35 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tdsc.2023.3314019",
+      "title": "Double Issuer-Hiding Attribute-Based Credentials From Tag-Based Aggregatable Mercurial Signatures",
+      "authors": [
+        "Rui Shi",
+        "Yang Yang",
+        "Yingjiu Li",
+        "Huamin Feng",
+        "Guozhen Shi",
+        "Hwee Hwa Pang",
+        "Robert H. Deng"
+      ],
+      "year": 2024,
+      "date": "2024-07-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "attribute-based credential",
+        "attribute based credential"
+      ],
+      "doi": "10.1109/tdsc.2023.3314019",
+      "url": "https://doi.org/10.1109/tdsc.2023.3314019",
+      "citedBy": 9,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tdsc.2023.3303834",
       "title": "Threshold Delegatable Anonymous Credentials With Controlled and Fine-Grained Delegation",
       "authors": [
@@ -1020,11 +786,35 @@
       "type": "journal",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
       "keywords": [
-        "attribute-based credential"
+        "attribute-based credential",
+        "attribute based credential"
       ],
       "doi": "10.1109/tdsc.2024.3452195",
       "url": "https://doi.org/10.1109/tdsc.2024.3452195",
       "citedBy": 1,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/tdsc.2025.3597949",
+      "title": "Privacy-Preserving and Traceable Certificateless Anonymous Mutual Authentication Scheme for IoT",
+      "authors": [
+        "Bei Gong",
+        "Yong Wu",
+        "Akhtar Badshah",
+        "Muhammad Waqas"
+      ],
+      "year": 2025,
+      "date": "2025-11-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tdsc.2025.3597949",
+      "url": "https://doi.org/10.1109/tdsc.2025.3597949",
+      "citedBy": 4,
       "source": "Crossref"
     },
     {
@@ -1052,6 +842,31 @@
       ],
       "doi": "10.1109/tdsc.2025.3614900",
       "url": "https://doi.org/10.1109/tdsc.2025.3614900",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/tdsc.2026.3704353",
+      "title": "Privately Accountable Multi-Signature for Issuer-Hiding Credentials",
+      "authors": [
+        "Haochen Yang",
+        "Yong Yu",
+        "Qian Zhang",
+        "Keyan Xin",
+        "Huilin Li",
+        "Dongxiao Yu"
+      ],
+      "year": 2026,
+      "date": "2026-01-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tdsc.2026.3704353",
+      "url": "https://doi.org/10.1109/tdsc.2026.3704353",
       "citedBy": 0,
       "source": "Crossref"
     },
@@ -1132,6 +947,33 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tdsc.2026.3658312",
+      "title": "Attribute-Based Credentials With Verifiable Human Binding: Toward Compactness and Revocability",
+      "authors": [
+        "Yulin Liu",
+        "Debiao He",
+        "Jianting Ning",
+        "Zijian Bao",
+        "Cong Peng"
+      ],
+      "year": 2026,
+      "date": "2026-05-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "attribute-based credential",
+        "attribute based credential"
+      ],
+      "doi": "10.1109/tdsc.2026.3658312",
+      "url": "https://doi.org/10.1109/tdsc.2026.3658312",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tifs.2024.3443622",
       "title": "DTACB: Dynamic Threshold Anonymous Credentials With Batch-Showing",
       "authors": [
@@ -1203,6 +1045,32 @@
       "doi": "10.1109/tifs.2025.3574979",
       "url": "https://doi.org/10.1109/tifs.2025.3574979",
       "citedBy": 3,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/tifs.2025.3635058",
+      "title": "DISC: Decentralized Identity System With Self-Sovereign Credential Aggregation",
+      "authors": [
+        "Yang Yang",
+        "Wai Keung Ching",
+        "Minming Huang",
+        "Supachate Innet",
+        "Guomin Yang",
+        "HweeHua Pang",
+        "Robert H. Deng"
+      ],
+      "year": 2025,
+      "date": "2025-01-01",
+      "venueId": "tifs",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "venueShort": "TIFS",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tifs.2025.3635058",
+      "url": "https://doi.org/10.1109/tifs.2025.3635058",
+      "citedBy": 1,
       "source": "Crossref"
     },
     {
@@ -1412,7 +1280,8 @@
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
       "keywords": [
         "anonymous credential",
-        "anonymous credentials"
+        "anonymous credentials",
+        "traceable anonymous credential"
       ],
       "doi": "10.1109/tifs.2026.3698598",
       "url": "https://doi.org/10.1109/tifs.2026.3698598",
@@ -1438,7 +1307,8 @@
       "type": "journal",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
       "keywords": [
-        "selective disclosure credential"
+        "selective disclosure credential",
+        "selective disclosure credentials"
       ],
       "doi": "10.1109/tifs.2026.3696205",
       "url": "https://doi.org/10.1109/tifs.2026.3696205",
