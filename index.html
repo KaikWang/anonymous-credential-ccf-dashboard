@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>匿名凭证 CCF 论文看板</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">CCF / 信息安全 / 2024-2026.07</p>
+          <h1>匿名凭证相关论文看板</h1>
+          <p class="subhead">按 CCF 推荐目录中的会议与期刊聚合，支持折叠浏览、当前 venue 内检索、时间排序、年度趋势和发表数量排行。</p>
+        </div>
+        <div class="heroStats" id="heroStats"></div>
+      </section>
+
+      <section class="toolbar">
+        <label class="searchBox">
+          <span>全局检索</span>
+          <input id="globalSearch" type="search" placeholder="标题、作者、关键词、摘要" />
+        </label>
+        <label>
+          类型
+          <select id="typeFilter">
+            <option value="all">全部</option>
+            <option value="journal">期刊</option>
+            <option value="conference">会议</option>
+          </select>
+        </label>
+        <label>
+          CCF/目录等级
+          <select id="levelFilter">
+            <option value="all">全部</option>
+          </select>
+        </label>
+        <label>
+          每页
+          <select id="pageSize">
+            <option value="6">6</option>
+            <option value="10">10</option>
+            <option value="20">20</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="insights">
+        <div class="panel">
+          <div class="panelHead">
+            <h2>发表数量排行</h2>
+            <span id="leaderLabel"></span>
+          </div>
+          <div id="rankChart" class="rankChart"></div>
+        </div>
+        <div class="panel">
+          <div class="panelHead">
+            <h2>年度趋势</h2>
+            <span>按当前筛选聚合</span>
+          </div>
+          <div id="trendChart" class="trendChart"></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="listHead">
+          <h2>期刊与会议</h2>
+          <div class="pager">
+            <button id="prevPage" type="button" aria-label="上一页">‹</button>
+            <span id="pageInfo"></span>
+            <button id="nextPage" type="button" aria-label="下一页">›</button>
+          </div>
+        </div>
+        <div id="venueList" class="venueList"></div>
+      </section>
+    </main>
+
+    <script src="src/app.js"></script>
+  </body>
+</html>
