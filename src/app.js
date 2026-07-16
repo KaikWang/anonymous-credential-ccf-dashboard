@@ -5,6 +5,7 @@ const state = {
   level: "all",
   page: 1,
   pageSize: 6,
+  titleLang: "en",
   openVenues: new Set(),
   venueQueries: {},
   venueSorts: {},
@@ -16,6 +17,7 @@ function textMatch(paper, query) {
   if (!query) return true;
   const haystack = [
     paper.title,
+    paper.titleZh || "",
     paper.abstract,
     paper.venue,
     paper.venueShort,
@@ -100,9 +102,13 @@ function sortPapers(papers, sortKey) {
   const sorted = [...papers];
   if (sortKey === "oldest") sorted.sort((a, b) => a.date.localeCompare(b.date));
   if (sortKey === "newest") sorted.sort((a, b) => b.date.localeCompare(a.date));
-  if (sortKey === "title") sorted.sort((a, b) => a.title.localeCompare(b.title));
+  if (sortKey === "title") sorted.sort((a, b) => shownTitle(a).localeCompare(shownTitle(b)));
   if (sortKey === "cited") sorted.sort((a, b) => b.citedBy - a.citedBy);
   return sorted;
+}
+
+function shownTitle(paper) {
+  return state.titleLang === "zh" ? paper.titleZh || paper.title : paper.title;
 }
 
 function renderVenue(venue) {
@@ -152,12 +158,15 @@ function renderVenue(venue) {
 
 function renderArticle(paper) {
   const authors = paper.authors.length ? paper.authors.join(", ") : "作者信息暂缺";
+  const title = shownTitle(paper);
+  const subtitle = state.titleLang === "zh" && paper.titleZh && paper.titleZh !== paper.title ? `<div class="originalTitle">${paper.title}</div>` : "";
   return `
     <article class="article">
       <div class="articleTop">
-        <h4>${paper.title}</h4>
+        <h4>${title}</h4>
         <a href="${paper.url}" target="_blank" rel="noreferrer">DOI/来源</a>
       </div>
+      ${subtitle}
       <div class="articleMeta">
         <span>${paper.date}</span>
         <span>${authors}</span>
@@ -210,6 +219,11 @@ function bindEvents() {
   $("#pageSize").addEventListener("change", (event) => {
     state.pageSize = Number(event.target.value);
     state.page = 1;
+    render();
+  });
+  $("#titleLangToggle").addEventListener("click", () => {
+    state.titleLang = state.titleLang === "en" ? "zh" : "en";
+    $("#titleLangToggle").textContent = state.titleLang === "zh" ? "标题：中文" : "标题：英文";
     render();
   });
   $("#prevPage").addEventListener("click", () => {

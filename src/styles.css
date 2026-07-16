@@ -117,7 +117,7 @@ h2 {
 
 .toolbar {
   display: grid;
-  grid-template-columns: 1fr 170px 190px 120px;
+  grid-template-columns: 1fr 170px 190px 120px 128px;
   gap: 12px;
   padding: 16px;
   border: 1px solid var(--line);
@@ -237,7 +237,8 @@ select {
 }
 
 .pager button,
-.iconButton {
+.iconButton,
+.textButton {
   width: 38px;
   height: 38px;
   border: 1px solid var(--line);
@@ -245,6 +246,13 @@ select {
   background: var(--surface);
   color: var(--ink);
   cursor: pointer;
+}
+
+.textButton {
+  width: 100%;
+  height: 42px;
+  align-self: end;
+  font-weight: 800;
 }
 
 .pager button:disabled {
@@ -335,6 +343,13 @@ select {
   margin: 0 0 8px;
   font-size: 16px;
   line-height: 1.45;
+}
+
+.originalTitle {
+  margin: -2px 0 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
 }
 
 .article p {

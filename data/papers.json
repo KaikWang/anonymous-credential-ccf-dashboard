@@ -26,7 +26,17 @@
     "issuer hiding anonymous credential",
     "anonymous authorization credential",
     "credential revocation privacy",
-    "BBS signature credential"
+    "BBS signature credential",
+    "verifiable credential",
+    "digital credential privacy",
+    "self sovereign identity credential",
+    "decentralized identity credential",
+    "anonymous certificate",
+    "pseudonymous credential",
+    "credential accumulator",
+    "certificate revocation accumulator",
+    "privacy authentication credential",
+    "credential wallet privacy"
   ],
   "ccfSource": "/home/wkk/CCF_rank/Rank.pdf",
   "paperSource": "Crossref",
@@ -42,11 +52,11 @@
         "ieee trans. dependable secur. comput.",
         "ieee trans dependable secur comput"
       ],
-      "count": 13,
+      "count": 21,
       "yearly": {
         "2024": 4,
-        "2025": 3,
-        "2026": 6
+        "2025": 6,
+        "2026": 11
       }
     },
     {
@@ -60,11 +70,29 @@
         "ieee trans. inf. forensics secur.",
         "ieee trans inf forensics secur"
       ],
-      "count": 13,
+      "count": 15,
       "yearly": {
-        "2024": 1,
-        "2025": 7,
+        "2024": 2,
+        "2025": 8,
         "2026": 5
+      }
+    },
+    {
+      "id": "comnet",
+      "name": "Computer Networks",
+      "short": "Computer Networks",
+      "type": "journal",
+      "ccfLevel": "A",
+      "aliases": [
+        "computer networks",
+        "comput. networks",
+        "comput networks"
+      ],
+      "count": 11,
+      "yearly": {
+        "2024": 5,
+        "2025": 3,
+        "2026": 3
       }
     },
     {
@@ -77,9 +105,9 @@
         "acm conference on computer and communications security",
         "computer and communications security"
       ],
-      "count": 7,
+      "count": 8,
       "yearly": {
-        "2024": 4,
+        "2024": 5,
         "2025": 3
       }
     },
@@ -92,10 +120,26 @@
       "aliases": [
         "iacr communications in cryptology"
       ],
-      "count": 4,
+      "count": 5,
       "yearly": {
         "2025": 1,
-        "2026": 3
+        "2026": 4
+      }
+    },
+    {
+      "id": "ndss",
+      "name": "Network and Distributed System Security Symposium",
+      "short": "NDSS",
+      "type": "conference",
+      "ccfLevel": "A+",
+      "aliases": [
+        "network and distributed system security symposium",
+        "ndss"
+      ],
+      "count": 4,
+      "yearly": {
+        "2024": 2,
+        "2026": 2
       }
     },
     {
@@ -114,19 +158,18 @@
       }
     },
     {
-      "id": "ndss",
-      "name": "Network and Distributed System Security Symposium",
-      "short": "NDSS",
+      "id": "pkc",
+      "name": "International Workshop on Practice and Theory in Public Key Cryptography",
+      "short": "PKC",
       "type": "conference",
-      "ccfLevel": "A+",
+      "ccfLevel": "C/CCF B conf",
       "aliases": [
-        "network and distributed system security symposium",
-        "ndss"
+        "practice and theory in public key cryptography",
+        "public key cryptography"
       ],
       "count": 3,
       "yearly": {
-        "2024": 2,
-        "2026": 1
+        "2026": 3
       }
     },
     {
@@ -143,12 +186,107 @@
       "yearly": {
         "2025": 2
       }
+    },
+    {
+      "id": "crypto",
+      "name": "International Cryptology Conference",
+      "short": "CRYPTO",
+      "type": "conference",
+      "ccfLevel": "A+",
+      "aliases": [
+        "international cryptology conference",
+        "advances in cryptology crypto"
+      ],
+      "count": 2,
+      "yearly": {
+        "2025": 2
+      }
+    },
+    {
+      "id": "infocom",
+      "name": "IEEE International Conference on Computer Communications",
+      "short": "INFOCOM",
+      "type": "conference",
+      "ccfLevel": "A+",
+      "aliases": [
+        "ieee international conference on computer communications",
+        "ieee infocom",
+        "infocom"
+      ],
+      "count": 2,
+      "yearly": {
+        "2024": 1,
+        "2025": 1
+      }
+    },
+    {
+      "id": "asiacrypt",
+      "name": "Annual International Conference on the Theory and Application of Cryptology and Information Security",
+      "short": "ASIACRYPT",
+      "type": "conference",
+      "ccfLevel": "A+",
+      "aliases": [
+        "asiacrypt",
+        "advances in cryptology asiacrypt",
+        "theory and application of cryptology and information security"
+      ],
+      "count": 1,
+      "yearly": {
+        "2024": 1
+      }
+    },
+    {
+      "id": "dsn",
+      "name": "International Conference on Dependable Systems and Networks",
+      "short": "DSN",
+      "type": "conference",
+      "ccfLevel": "C/CCF B conf",
+      "aliases": [
+        "international conference on dependable systems and networks",
+        "dependable systems and networks",
+        "dsn"
+      ],
+      "count": 1,
+      "yearly": {
+        "2024": 1
+      }
+    },
+    {
+      "id": "esorics",
+      "name": "European Symposium on Research in Computer Security",
+      "short": "ESORICS",
+      "type": "conference",
+      "ccfLevel": "C/CCF B conf",
+      "aliases": [
+        "european symposium on research in computer security",
+        "esorics"
+      ],
+      "count": 1,
+      "yearly": {
+        "2025": 1
+      }
+    },
+    {
+      "id": "eurocrypt",
+      "name": "International Conference on the Theory and Applications of Cryptographic Techniques",
+      "short": "EUROCRYPT",
+      "type": "conference",
+      "ccfLevel": "A+",
+      "aliases": [
+        "eurocrypt",
+        "theory and applications of cryptographic techniques"
+      ],
+      "count": 1,
+      "yearly": {
+        "2026": 1
+      }
     }
   ],
   "papers": [
     {
       "id": "10.1109/acsac67867.2025.00042",
       "title": "Compact and Selective Disclosure for Verifiable Credentials",
+      "titleZh": "Compact and 选择性披露 for 可验证凭证",
       "authors": [
         "Alessandro Buldini",
         "Carlo Mazzocca",
@@ -163,7 +301,9 @@
       "ccfLevel": "C/CCF B conf",
       "type": "conference",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
+      "keywords": [
+        "verifiable credential"
+      ],
       "doi": "10.1109/acsac67867.2025.00042",
       "url": "https://doi.org/10.1109/acsac67867.2025.00042",
       "citedBy": 5,
@@ -172,6 +312,7 @@
     {
       "id": "10.1109/acsac67867.2025.00039",
       "title": "R+R: Anonymous Authentication and Key Agreement, Revisited",
+      "titleZh": "R+R: 匿名认证 and Key Agreement, Revisited",
       "authors": [
         "Yanqi Zhao",
         "Xiangyu Liu",
@@ -199,8 +340,37 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1007/978-981-96-0888-1_10",
+      "title": "Delegatable Anonymous Credentials from Mercurial Signatures with Stronger Privacy",
+      "titleZh": "可委托 匿名凭证 from Mercurial 签名 with Stronger 隐私",
+      "authors": [
+        "Scott Griffy",
+        "Anna Lysyanskaya",
+        "Omid Mir",
+        "Octavio Perez Kempner",
+        "Daniel Slamanig"
+      ],
+      "year": 2024,
+      "date": "2024-12-11",
+      "venueId": "asiacrypt",
+      "venue": "Annual International Conference on the Theory and Application of Cryptology and Information Security",
+      "venueShort": "ASIACRYPT",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential",
+        "anonymous credentials"
+      ],
+      "doi": "10.1007/978-981-96-0888-1_10",
+      "url": "https://doi.org/10.1007/978-981-96-0888-1_10",
+      "citedBy": 2,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1145/3634737.3637641",
       "title": "ALLOSAUR: Accumulator with Low-Latency Oblivious Sublinear Anonymous credential Updates with Revocations",
+      "titleZh": "ALLOSAUR: 累加器 with Low-Latency Oblivious Sublinear Anonymous 凭证 Updates with 撤销s",
       "authors": [
         "Samuel Jaques",
         "Hart Montgomery",
@@ -225,6 +395,7 @@
     {
       "id": "10.1145/3634737.3659427",
       "title": "POSTER: Addressing the Privacy by Use Challenges in Verifiable Credential based Digital Wallets",
+      "titleZh": "POSTER: Addressing the 隐私 by Use Challenges in 可验证凭证 based Digital 钱包s",
       "authors": [
         "Jongkil Jay Jeong",
         "Lu-xing Yang",
@@ -243,7 +414,9 @@
       "ccfLevel": "A+",
       "type": "conference",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
+      "keywords": [
+        "verifiable credential"
+      ],
       "doi": "10.1145/3634737.3659427",
       "url": "https://doi.org/10.1145/3634737.3659427",
       "citedBy": 1,
@@ -252,6 +425,7 @@
     {
       "id": "10.1145/3634737.3637656",
       "title": "Revocable TACO: Revocable Threshold based Anonymous Credentials over Blockchains",
+      "titleZh": "可撤销 TACO: 可撤销 阈值 based 匿名凭证 over 区块链s",
       "authors": [
         "Kanchan Bisht",
         "Neel Yogendra Kansagra",
@@ -280,6 +454,7 @@
     {
       "id": "10.1145/3634737.3637635",
       "title": "SilentProof: Anonymous Authentication with Blockchain-Backed Offloading",
+      "titleZh": "Silent证明: 匿名认证 with 区块链-Backed Offloading",
       "authors": [
         "Jamal H. Mosakheil",
         "Kan Yang"
@@ -301,8 +476,38 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1145/3658644.3690356",
+      "title": "zkLogin: Privacy-Preserving Blockchain Authentication with Existing Credentials",
+      "titleZh": "zkLogin: 隐私保护 区块链 认证 with Existing 凭证s",
+      "authors": [
+        "Foteini Baldimtsi",
+        "Konstantinos Kryptos Chalkias",
+        "Yan Ji",
+        "Jonas Lindstrøm",
+        "Deepak Maram",
+        "Ben Riva",
+        "Arnab Roy",
+        "Mahdi Sedaghat",
+        "Joy Wang"
+      ],
+      "year": 2024,
+      "date": "2024-12-02",
+      "venueId": "ccs",
+      "venue": "ACM Conference on Computer and Communications Security",
+      "venueShort": "CCS",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1145/3658644.3690356",
+      "url": "https://doi.org/10.1145/3658644.3690356",
+      "citedBy": 32,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1145/3733820.3764678",
       "title": "Post-Quantum Issuer-Hiding Anonymous Credential Scheme",
+      "titleZh": "后量子 发行方隐藏 匿名凭证 方案",
       "authors": [
         "The-Anh Ta",
         "Sid Chau"
@@ -327,6 +532,7 @@
     {
       "id": "10.1145/3733802.3764056",
       "title": "Temporally-limited blind-regroup of anonymous credentials",
+      "titleZh": "Temporally-limited blind-regroup of 匿名凭证",
       "authors": [
         "Liqun Chen",
         "Chin Hei Ho",
@@ -353,6 +559,7 @@
     {
       "id": "10.1145/3719027.3765163",
       "title": "Revisiting Keyed-Verification Anonymous Credentials",
+      "titleZh": "Revisiting Keyed-Verification 匿名凭证",
       "authors": [
         "Michele Orrù"
       ],
@@ -374,8 +581,412 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1007/978-3-032-01887-8_11",
+      "title": "Multi-Holder Anonymous Credentials from BBS Signatures",
+      "titleZh": "Multi-Holder 匿名凭证 from BBS 签名",
+      "authors": [
+        "Andrea Flamini",
+        "Eysa Lee",
+        "Anna Lysyanskaya"
+      ],
+      "year": 2025,
+      "date": "2025-01-01",
+      "venueId": "crypto",
+      "venue": "International Cryptology Conference",
+      "venueShort": "CRYPTO",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential",
+        "anonymous credentials"
+      ],
+      "doi": "10.1007/978-3-032-01887-8_11",
+      "url": "https://doi.org/10.1007/978-3-032-01887-8_11",
+      "citedBy": 3,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1007/978-3-032-01887-8_10",
+      "title": "Server-Aided Anonymous Credentials",
+      "titleZh": "Server-Aided 匿名凭证",
+      "authors": [
+        "Rutchathon Chairattana-Apirom",
+        "Franklin Harding",
+        "Anna Lysyanskaya",
+        "Stefano Tessaro"
+      ],
+      "year": 2025,
+      "date": "2025-01-01",
+      "venueId": "crypto",
+      "venue": "International Cryptology Conference",
+      "venueShort": "CRYPTO",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential",
+        "anonymous credentials"
+      ],
+      "doi": "10.1007/978-3-032-01887-8_10",
+      "url": "https://doi.org/10.1007/978-3-032-01887-8_10",
+      "citedBy": 6,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2024.110426",
+      "title": "A practical and flexible PUF-based end-to-end anonymous authentication protocol for IoT",
+      "titleZh": "A practical and flexible PUF-based end-to-end 匿名认证 协议 for IoT",
+      "authors": [
+        "Sensen Li",
+        "Yicai Huang",
+        "Bin Yu"
+      ],
+      "year": 2024,
+      "date": "2024-06-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1016/j.comnet.2024.110426",
+      "url": "https://doi.org/10.1016/j.comnet.2024.110426",
+      "citedBy": 14,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2024.110498",
+      "title": "Beyond selective disclosure: Extending distributed p-ABC implementations by commit-and-prove techniques",
+      "titleZh": "Beyond 选择性披露: Extending distributed p-ABC implementations by commit-and-prove techniques",
+      "authors": [
+        "Jesús García-Rodríguez",
+        "Stephan Krenn",
+        "Jorge Bernal Bernabe",
+        "Antonio Skarmeta"
+      ],
+      "year": 2024,
+      "date": "2024-06-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1016/j.comnet.2024.110498",
+      "url": "https://doi.org/10.1016/j.comnet.2024.110498",
+      "citedBy": 3,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.37256/cnc.2220244281",
+      "title": "DeAuth: A Decentralized Authentication and Authorization Scheme for Secure Private Data Sharing",
+      "titleZh": "DeAuth: A Decentralized 认证 and 授权 方案 for Secure Private Data Sharing",
+      "authors": [
+        "Phillipe Austria",
+        "Yoohwan Kim",
+        "Ju-Yeon Jo"
+      ],
+      "year": 2024,
+      "date": "2024-07-05",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "The sharing of private information is a daunting, multifaceted, and expensive undertaking. Furthermore, identity management is an additional challenge that poses significant technological, operational, and legal obstacles. Present solutions and their accompanying infrastructures rely on centralized models that are susceptible to hacking and can hinder data control by the rightful owner. Consequently, blockchain technology has generated interest in the fields of identity and access control. This technology is viewed as a potential solution due to its ability to offer decentralization, transparency, provenance, security, and privacy benefits. Nevertheless, a completely decentralized and private solution that enables data owners to control their private data has yet to be presented. In this research, we introduce DeAuth, a novel decentralized, authentication and authorization scheme for secure private data transfer. DeAuth combines blockchain, smart-contracts, decentralized identity, and distributed peer-to-peer (P2P) storage to give users more control of their private data, and permissioning power to share without centralized services. For this scheme, identity is proven using decentralized identifiers and verifiable credentials, while authorization to share data is performed using the blockchain. A prototype was developed using the Ethereum Blockchain and the InterPlanetary Files System, a P2P file sharing protocol. We evaluated DeAuth through a use-case study and metrics such as security, performance, and cost. Our findings indicate DeAuth to be viable alternative to using centralized services; however, the underlying technologies are still in its infancies and require more testing before it can supplant traditional services.",
+      "keywords": [
+        "verifiable credential"
+      ],
+      "doi": "10.37256/cnc.2220244281",
+      "url": "https://doi.org/10.37256/cnc.2220244281",
+      "citedBy": 1,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2024.110754",
+      "title": "BIAS: A novel secure and efficient biometric-based anonymous authentication scheme",
+      "titleZh": "BIAS: A novel secure and 高效 biometric-based 匿名认证 方案",
+      "authors": [
+        "Qiang Zhu",
+        "Lin You",
+        "Geng-Ran Hu",
+        "Wei-Nan Liu"
+      ],
+      "year": 2024,
+      "date": "2024-12-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1016/j.comnet.2024.110754",
+      "url": "https://doi.org/10.1016/j.comnet.2024.110754",
+      "citedBy": 1,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1145/3712335.3712393",
+      "title": "An Efficient Anonymous Authentication Scheme for Cross-zone Scenarios in VANETs",
+      "titleZh": "An 高效 匿名认证 方案 for Cross-zone Scenarios in VANETs",
+      "authors": [
+        "Ruomeng Lin",
+        "Wei Ma",
+        "Kaiyue Li"
+      ],
+      "year": 2024,
+      "date": "2024-12-22",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1145/3712335.3712393",
+      "url": "https://doi.org/10.1145/3712335.3712393",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2025.111084",
+      "title": "A security-enhanced certificateless conditional privacy-preserving authentication scheme with collusion-resistance for IoV",
+      "titleZh": "A 安全-enhanced 证书less conditional 隐私保护 认证 方案 with collusion-resistance for IoV",
+      "authors": [
+        "Feixiang Ye",
+        "Wanqing Wu"
+      ],
+      "year": 2025,
+      "date": "2025-03-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1016/j.comnet.2025.111084",
+      "url": "https://doi.org/10.1016/j.comnet.2025.111084",
+      "citedBy": 8,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2025.111083",
+      "title": "Certificate-based remote auditing protocol with privacy protection and deduplication functions for cloud-assisted applications",
+      "titleZh": "证书-based remote auditing 协议 with 隐私 protection and deduplication functions for cloud-assisted applications",
+      "authors": [
+        "Yuchen Zhang",
+        "Jinyong Chang",
+        "Yangxi Chen",
+        "Ronghua Xu"
+      ],
+      "year": 2025,
+      "date": "2025-03-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1016/j.comnet.2025.111083",
+      "url": "https://doi.org/10.1016/j.comnet.2025.111083",
+      "citedBy": 5,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2025.111492",
+      "title": "EUAV: An enhanced blockchain-based two-factor anonymous authentication key agreement protocol for UAV networks",
+      "titleZh": "EUAV: An enhanced 区块链-based two-factor 匿名认证 key agreement 协议 for UAV networks",
+      "authors": [
+        "Yidan Liu",
+        "Liujia Cai",
+        "Haoyuan Xue",
+        "Bing Gao",
+        "Xiangyu Wang",
+        "Siqi Lu",
+        "Yongjuan Wang"
+      ],
+      "year": 2025,
+      "date": "2025-10-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1016/j.comnet.2025.111492",
+      "url": "https://doi.org/10.1016/j.comnet.2025.111492",
+      "citedBy": 3,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2025.111922",
+      "title": "DAC-UAV: A secure and adaptive task scheduling framework for UAVs based on dynamic anonymous credentials",
+      "titleZh": "DAC-UAV: A secure and adaptive task scheduling 框架 for UAVs based on 动态 匿名凭证",
+      "authors": [
+        "Luxian Zhang",
+        "Zuobin Ying",
+        "Jianping Cai",
+        "Wenqi Li",
+        "Yanzekun Zhao"
+      ],
+      "year": 2026,
+      "date": "2026-02-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential",
+        "anonymous credentials"
+      ],
+      "doi": "10.1016/j.comnet.2025.111922",
+      "url": "https://doi.org/10.1016/j.comnet.2025.111922",
+      "citedBy": 1,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2026.112093",
+      "title": "An improved dynamic anonymous authentication and key agreement scheme for resource constrained IoT devices",
+      "titleZh": "An improved 动态 匿名认证 and key agreement 方案 for resource constrained IoT devices",
+      "authors": [
+        "Junfeng Tian",
+        "Rongyi Fei"
+      ],
+      "year": 2026,
+      "date": "2026-04-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1016/j.comnet.2026.112093",
+      "url": "https://doi.org/10.1016/j.comnet.2026.112093",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1016/j.comnet.2026.112181",
+      "title": "RCBPS: Revocable certificate-based proxy signature scheme in the standard model for secure cloudIoT communications",
+      "titleZh": "RCBPS: 可撤销 证书-based proxy signature 方案 in the standard model for secure cloudIoT communications",
+      "authors": [
+        "Guangjin Zhang",
+        "Yanwei Zhou",
+        "Xianxiang Liu",
+        "Bo Yang",
+        "Mingwu Zhang"
+      ],
+      "year": 2026,
+      "date": "2026-05-01",
+      "venueId": "comnet",
+      "venue": "Computer Networks",
+      "venueShort": "Computer Networks",
+      "ccfLevel": "A",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1016/j.comnet.2026.112181",
+      "url": "https://doi.org/10.1016/j.comnet.2026.112181",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/dsn-s60304.2024.00025",
+      "title": "Secure Data Provenance in Internet of Vehicles with Verifiable Credentials for Security and Privacy",
+      "titleZh": "Secure Data Provenance in Internet of Vehicles with 可验证凭证 for 安全 and 隐私",
+      "authors": [
+        "Anuj Nepal",
+        "Robin Doss",
+        "Frank Jiang"
+      ],
+      "year": 2024,
+      "date": "2024-06-24",
+      "venueId": "dsn",
+      "venue": "International Conference on Dependable Systems and Networks",
+      "venueShort": "DSN",
+      "ccfLevel": "C/CCF B conf",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "verifiable credential"
+      ],
+      "doi": "10.1109/dsn-s60304.2024.00025",
+      "url": "https://doi.org/10.1109/dsn-s60304.2024.00025",
+      "citedBy": 3,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1007/978-3-032-07901-5_3",
+      "title": "Functional Credentials: A Practical Construction for the European Digital Identity",
+      "titleZh": "Functional 凭证s: A Practical Construction for the European Digital Identity",
+      "authors": [
+        "Giovanni Bartolomeo"
+      ],
+      "year": 2025,
+      "date": "2025-10-12",
+      "venueId": "esorics",
+      "venue": "European Symposium on Research in Computer Security",
+      "venueShort": "ESORICS",
+      "ccfLevel": "C/CCF B conf",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1007/978-3-032-07901-5_3",
+      "url": "https://doi.org/10.1007/978-3-032-07901-5_3",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1007/978-3-032-25317-0_12",
+      "title": "Device-Bound Anonymous Credentials With(out) Trusted Hardware",
+      "titleZh": "Device-Bound 匿名凭证 With(out) Trusted Hardware",
+      "authors": [
+        "Karla Friedrichs",
+        "Franklin Harding",
+        "Anja Lehmann",
+        "Anna Lysyanskaya"
+      ],
+      "year": 2026,
+      "date": "2026-01-01",
+      "venueId": "eurocrypt",
+      "venue": "International Conference on the Theory and Applications of Cryptographic Techniques",
+      "venueShort": "EUROCRYPT",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential",
+        "anonymous credentials"
+      ],
+      "doi": "10.1007/978-3-032-25317-0_12",
+      "url": "https://doi.org/10.1007/978-3-032-25317-0_12",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
       "id": "10.62056/aey7n59p1",
       "title": "Keyed-Verification Anonymous Credentials with Highly Efficient Partial Disclosure",
+      "titleZh": "Keyed-Verification 匿名凭证 with Highly 高效 Partial Disclosure",
       "authors": [
         "Omid Mirzamohammadi",
         "Jan Bobolz",
@@ -405,6 +1016,7 @@
     {
       "id": "10.62056/ak5wl8n4e",
       "title": "Post-Quantum Traceable Anonymous Credentials from Lattices",
+      "titleZh": "后量子 可追踪 匿名凭证 from 格s",
       "authors": [
         "Madusha Chathurangi",
         "Qinyi Li",
@@ -432,6 +1044,7 @@
     {
       "id": "10.62056/a3qjmpgxq",
       "title": "Anonymous Credentials from ECDSA",
+      "titleZh": "匿名凭证 from ECDSA",
       "authors": [
         "Matteo Frigo",
         "abhi shelat"
@@ -454,8 +1067,34 @@
       "source": "Crossref"
     },
     {
+      "id": "10.62056/ayivr-zn4",
+      "title": "Attribute-Based Threshold Issuance Anonymous Counting Tokens and Its Application to Sybil-Resistant Self-Sovereign Identity",
+      "titleZh": "Attribute-Based 阈值 Issuance Anonymous Counting Tokens and Its Application to Sybil-Resistant 自主主权身份",
+      "authors": [
+        "Behzad Abdolmaleki",
+        "Antonis Michalas",
+        "Reyhaneh Rabaninejad*",
+        "Sebastian Ramacher",
+        "Daniel Slamanig"
+      ],
+      "year": 2026,
+      "date": "2026-05-04",
+      "venueId": "iacr-cic-candidate",
+      "venue": "IACR Communications in Cryptology / CCF Cryptology Candidate",
+      "venueShort": "IACR CiC",
+      "ccfLevel": "候选待确认",
+      "type": "conference",
+      "abstract": "Self-sovereign identity (SSI) systems empower users to (anonymously) establish and verify their identity when accessing both digital and real-world resources, emerging as a promising privacy-preserving solution for user-centric identity management. While prior work, such as CanDID (IEEE S&amp; P 2021) made strides toward decentralized and Sybil-resistant SSI, significant limitations remain. Specifically, CanDID fails to ensure unlinkability in the presence of a single malicious issuer and requires frequent user-issuer interactions to obtain each application-specific credential, contradicting the non-interactive ideals of SSI, whose core aim is to give users full control over their identities. \n                   This paper first introduces the concept of publicly verifiable threshold anonymous counting tokens (tACT). Unlike recent approaches confined to centralized settings (Benhamouda et al., ASIACRYPT 2023), tACT operates in a distributed-trust environment. Accompanied by a formal security model and a provably secure instantiation, tACT introduces a novel dimension to token issuance, which, we believe, holds independent interest. \n                   Next, the paper leverages the proposed tACT scheme to construct an efficient Sybil-resistant SSI system. This system supports various functionalities, including threshold issuance, unlinkable multi-show selective disclosure, and non-interactive, non-transferable     credentials.     The proposed construction is backed by rigorous security definitions and proofs. In particular, we formalize the notion of strong unlinkability and prove our system secure under this model, addressing the privacy limitations of CanDID and ensuring robust privacy guarantees even in the presence of issuer-verifier collusion.     Finally, our benchmark results show an efficiency improvement in our construction when compared to CanDID, all while accommodating a greater number of issuers and additionally reducing to a one-round protocol that can be run in parallel with all issuers.",
+      "keywords": [],
+      "doi": "10.62056/ayivr-zn4",
+      "url": "https://doi.org/10.62056/ayivr-zn4",
+      "citedBy": 1,
+      "source": "Crossref"
+    },
+    {
       "id": "10.62056/ahsg893y6",
       "title": "zkExp: Zero-Knowledge Succinct Exponentiation Proofs",
+      "titleZh": "zkExp: 零知识 Succinct Exponentiation 证明",
       "authors": [
         "Biniyam Deressa",
         "M. Hasan"
@@ -478,8 +1117,66 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/icait62580.2024.10808094",
+      "title": "TrustPIoT: Blockchain-based Anonymous Authentication for Cross-Domain Intelligent PIoT",
+      "titleZh": "TrustPIoT: 区块链-based 匿名认证 for Cross-Domain Intelligent PIoT",
+      "authors": [
+        "Chao Hong",
+        "Peng Li",
+        "Haobin Ma",
+        "Yiwei Yang",
+        "Xinquan Zhou",
+        "Zhihong Liang",
+        "Dehua Zhou",
+        "Ruijia Zang"
+      ],
+      "year": 2024,
+      "date": "2024-08-16",
+      "venueId": "infocom",
+      "venue": "IEEE International Conference on Computer Communications",
+      "venueShort": "INFOCOM",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1109/icait62580.2024.10808094",
+      "url": "https://doi.org/10.1109/icait62580.2024.10808094",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/icrito66076.2025.11241228",
+      "title": "Confidential Credentials: Privacy-First Academic Verification on Oasis Sapphire",
+      "titleZh": "Confidential 凭证s: 隐私-First Academic Verification on Oasis Sapphire",
+      "authors": [
+        "Mayank Sharma",
+        "Siddhant Garg",
+        "Pranjal Kumar Ranjan",
+        "Anirudh Gautam",
+        "Aashi Sharma",
+        "Garima Thakur",
+        "Navjot Kumari"
+      ],
+      "year": 2025,
+      "date": "2025-09-18",
+      "venueId": "infocom",
+      "venue": "IEEE International Conference on Computer Communications",
+      "venueShort": "INFOCOM",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/icrito66076.2025.11241228",
+      "url": "https://doi.org/10.1109/icrito66076.2025.11241228",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
       "id": "10.14722/ndss.2024.24617",
       "title": "AAKA: An Anti-Tracking Cellular Authentication Scheme Leveraging Anonymous Credentials",
+      "titleZh": "AAKA: An Anti-Tracking Cellular 认证 方案 Leveraging 匿名凭证",
       "authors": [
         "Hexuan Yu",
         "Changlai Du",
@@ -510,6 +1207,7 @@
     {
       "id": "10.14722/ndss.2024.24017",
       "title": "Efficient and Timely Revocation of V2X Credentials",
+      "titleZh": "高效 and Timely 撤销 of V2X 凭证s",
       "authors": [
         "Gianluca Scopelliti",
         "Christoph Baumann",
@@ -534,6 +1232,7 @@
     {
       "id": "10.14722/ndss.2026.230213",
       "title": "CTng: Secure Certificate and Revocation Transparency",
+      "titleZh": "CTng: Secure 证书 and 撤销 Transparency",
       "authors": [
         "Jie Kong",
         "Damon James",
@@ -556,8 +1255,113 @@
       "source": "Crossref"
     },
     {
+      "id": "10.14722/ndss.2026.242854",
+      "title": "CtPhishCapture: Uncovering Credential-Theft-Based Phishing Scams Targeting Cryptocurrency Wallets",
+      "titleZh": "CtPhishCapture: Uncovering 凭证-Theft-Based Phishing Scams Targeting Cryptocurrency 钱包s",
+      "authors": [
+        "Hui Jiang",
+        "Zhenrui Zhang",
+        "Xiang Li",
+        "Yan Li",
+        "Anpeng Zhou",
+        "Chenghui Wu",
+        "Man Hou",
+        "Jia Zhang",
+        "Zongpeng Li"
+      ],
+      "year": 2026,
+      "date": "2026-01-01",
+      "venueId": "ndss",
+      "venue": "Network and Distributed System Security Symposium",
+      "venueShort": "NDSS",
+      "ccfLevel": "A+",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.14722/ndss.2026.242854",
+      "url": "https://doi.org/10.14722/ndss.2026.242854",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1007/978-3-032-26737-5_14",
+      "title": "Issuer Hiding for BBS-Based Anonymous Credentials",
+      "titleZh": "Issuer Hiding for BBS-Based 匿名凭证",
+      "authors": [
+        "Jonathan Katz",
+        "Marek Sefranek"
+      ],
+      "year": 2026,
+      "date": "2026-01-01",
+      "venueId": "pkc",
+      "venue": "International Workshop on Practice and Theory in Public Key Cryptography",
+      "venueShort": "PKC",
+      "ccfLevel": "C/CCF B conf",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential",
+        "anonymous credentials"
+      ],
+      "doi": "10.1007/978-3-032-26737-5_14",
+      "url": "https://doi.org/10.1007/978-3-032-26737-5_14",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1007/978-3-032-26737-5_13",
+      "title": "Lattice-Based Accumulator and Application to Anonymous Credential Revocation",
+      "titleZh": "格-Based 累加器 and Application to 匿名凭证 撤销",
+      "authors": [
+        "Victor Youdom Kemmoe",
+        "Anna Lysyanskaya",
+        "Ngoc Khanh Nguyen"
+      ],
+      "year": 2026,
+      "date": "2026-01-01",
+      "venueId": "pkc",
+      "venue": "International Workshop on Practice and Theory in Public Key Cryptography",
+      "venueShort": "PKC",
+      "ccfLevel": "C/CCF B conf",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential"
+      ],
+      "doi": "10.1007/978-3-032-26737-5_13",
+      "url": "https://doi.org/10.1007/978-3-032-26737-5_13",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1007/978-3-032-26731-3_4",
+      "title": "Tight Reductions for SIS-with-Hints Assumptions with Applications to Anonymous Credentials",
+      "titleZh": "Tight Reductions for SIS-with-Hints Assumptions with Applications to 匿名凭证",
+      "authors": [
+        "Ngoc Khanh Nguyen",
+        "Jan Niklas Siemer"
+      ],
+      "year": 2026,
+      "date": "2026-01-01",
+      "venueId": "pkc",
+      "venue": "International Workshop on Practice and Theory in Public Key Cryptography",
+      "venueShort": "PKC",
+      "ccfLevel": "C/CCF B conf",
+      "type": "conference",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous credential",
+        "anonymous credentials"
+      ],
+      "doi": "10.1007/978-3-032-26731-3_4",
+      "url": "https://doi.org/10.1007/978-3-032-26731-3_4",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/sp61157.2025.00129",
       "title": "AccuRevoke: Enhancing Certificate Revocation with Distributed Cryptographic Accumulators",
+      "titleZh": "AccuRevoke: Enhancing 证书 撤销 with Distributed Cryptographic 累加器s",
       "authors": [
         "Munshi Rejwan Ala Muid",
         "Taejoong Chung",
@@ -580,6 +1384,7 @@
     {
       "id": "10.1109/sp61157.2025.00128",
       "title": "Clubcards for the WebPKI: Smaller Certificate Revocation Tests in Theory and Practice",
+      "titleZh": "Clubcards for the WebPKI: Smaller 证书 撤销 Tests in Theory and Practice",
       "authors": [
         "John M. Schanck"
       ],
@@ -600,6 +1405,7 @@
     {
       "id": "10.1109/sp61157.2025.00114",
       "title": "Ring Referral: Efficient Publicly Verifiable Ad hoc Credential Scheme with Issuer and Strong User Anonymity for Decentralized Identity and More",
+      "titleZh": "Ring Referral: 高效 Publicly Verifiable Ad hoc 凭证 方案 with Issuer and Strong User Anonymity for 去中心化身份 and More",
       "authors": [
         "The-Anh Ta",
         "Xiangyu Hui",
@@ -622,6 +1428,7 @@
     {
       "id": "10.1109/sp63933.2026.00182",
       "title": "Vega: Low-Latency Zero-Knowledge Proofs over Existing Credentials",
+      "titleZh": "Vega: Low-Latency 零知识 证明 over Existing 凭证s",
       "authors": [
         "Darya Kaviani",
         "Srinath Setty"
@@ -643,6 +1450,7 @@
     {
       "id": "10.1109/tdsc.2023.3263742",
       "title": "Blacklisting Based Anonymous Authentication Scheme for Sharing Economy",
+      "titleZh": "Blacklisting Based 匿名认证 方案 for Sharing Economy",
       "authors": [
         "Cavit Özbay",
         "Albert Levi"
@@ -666,6 +1474,7 @@
     {
       "id": "10.1109/tdsc.2023.3287228",
       "title": "AnoPay: Anonymous Payment for Vehicle Parking With Updatable Credential",
+      "titleZh": "AnoPay: Anonymous Payment for Vehicle Parking With Updatable 凭证",
       "authors": [
         "Yang Yang",
         "Wenyi Xue",
@@ -691,6 +1500,7 @@
     {
       "id": "10.1109/tdsc.2023.3314019",
       "title": "Double Issuer-Hiding Attribute-Based Credentials From Tag-Based Aggregatable Mercurial Signatures",
+      "titleZh": "Double 发行方隐藏 基于属性的凭证 From Tag-Based Aggregatable Mercurial 签名",
       "authors": [
         "Rui Shi",
         "Yang Yang",
@@ -720,6 +1530,7 @@
     {
       "id": "10.1109/tdsc.2023.3303834",
       "title": "Threshold Delegatable Anonymous Credentials With Controlled and Fine-Grained Delegation",
+      "titleZh": "阈值 可委托 匿名凭证 With Controlled and Fine-Grained Delegation",
       "authors": [
         "Omid Mir",
         "Daniel Slamanig",
@@ -743,8 +1554,34 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tdsc.2024.3392470",
+      "title": "An Efficient Fuzzy Certificateless Signature-Based Authentication Scheme Using Anonymous Biometric Identities for VANETs",
+      "titleZh": "An 高效 Fuzzy 证书less 签名-Based 认证 方案 Using Anonymous Biometric Identities for VANETs",
+      "authors": [
+        "Liangliang Wang",
+        "Jiangwei Xu",
+        "Baodong Qin",
+        "Mi Wen",
+        "Kefei Chen"
+      ],
+      "year": 2025,
+      "date": "2025-01-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tdsc.2024.3392470",
+      "url": "https://doi.org/10.1109/tdsc.2024.3392470",
+      "citedBy": 17,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tdsc.2024.3474060",
       "title": "AccCred: Improved Accountable Anonymous Credentials With Dynamic Triple-Hiding Committees",
+      "titleZh": "AccCred: Improved Accountable 匿名凭证 With 动态 Triple-Hiding Committees",
       "authors": [
         "Sijiang Xie",
         "Rui Shi",
@@ -773,6 +1610,7 @@
     {
       "id": "10.1109/tdsc.2024.3452195",
       "title": "MoniPoly—An Expressive q-SDH-Based Anonymous Attribute-Based Credential System With Constant-Size Proofs",
+      "titleZh": "MoniPoly—An Expressive q-SDH-Based Anonymous 基于属性的凭证 系统 With Constant-Size 证明",
       "authors": [
         "Syh-Yuan Tan",
         "Thomas Groß"
@@ -795,8 +1633,33 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tdsc.2025.3595711",
+      "title": "DIDO+: Data Provenance From Restricted TLS 1.3 Websites With Selective Disclosure",
+      "titleZh": "DIDO+: Data Provenance From Restricted TLS 1.3 Websites With 选择性披露",
+      "authors": [
+        "Kwan Yin Chan",
+        "Handong Cui",
+        "Tsz Hon Yuen",
+        "Siu Ming Yiu"
+      ],
+      "year": 2025,
+      "date": "2025-11-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tdsc.2025.3595711",
+      "url": "https://doi.org/10.1109/tdsc.2025.3595711",
+      "citedBy": 1,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tdsc.2025.3597949",
       "title": "Privacy-Preserving and Traceable Certificateless Anonymous Mutual Authentication Scheme for IoT",
+      "titleZh": "隐私保护 and 可追踪 证书less Anonymous Mutual 认证 方案 for IoT",
       "authors": [
         "Bei Gong",
         "Yong Wu",
@@ -818,8 +1681,33 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tdsc.2025.3595141",
+      "title": "Sphinx: Certificateless Conditional Privacy-Preserving Authentication With Secure Transmission for VANETs",
+      "titleZh": "Sphinx: 证书less Conditional 隐私保护 认证 With Secure Transmission for VANETs",
+      "authors": [
+        "Mengjie Zhou",
+        "Chao Lin",
+        "Shengmin Xu",
+        "Wei Wu"
+      ],
+      "year": 2025,
+      "date": "2025-11-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tdsc.2025.3595141",
+      "url": "https://doi.org/10.1109/tdsc.2025.3595141",
+      "citedBy": 3,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tdsc.2025.3614900",
       "title": "Hecate: Threshold Anonymous Credentials With Private Verifiers and Issuer-Hiding",
+      "titleZh": "Hecate: 阈值 匿名凭证 With Private Verifiers and 发行方隐藏",
       "authors": [
         "Rui Shi",
         "Huamin Feng",
@@ -848,6 +1736,7 @@
     {
       "id": "10.1109/tdsc.2026.3704353",
       "title": "Privately Accountable Multi-Signature for Issuer-Hiding Credentials",
+      "titleZh": "Privately Accountable Multi-签名 for 发行方隐藏 凭证s",
       "authors": [
         "Haochen Yang",
         "Yong Yu",
@@ -873,6 +1762,7 @@
     {
       "id": "10.1109/tdsc.2025.3610546",
       "title": "Single Proof for Multi-Authentication: Decentralized Anonymous Functional Credentials Based on fNIZK",
+      "titleZh": "Single 证明 for Multi-认证: Decentralized Anonymous Functional 凭证s Based on fNIZK",
       "authors": [
         "Tianyu Zhaolu",
         "Huaqun Wang",
@@ -893,8 +1783,94 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tdsc.2025.3642030",
+      "title": "An Efficient Multi-Level and Cross-Domain Conditional Anonymous Authentication Scheme in V2G",
+      "titleZh": "An 高效 Multi-Level and Cross-Domain Conditional 匿名认证 方案 in V2G",
+      "authors": [
+        "Jing-Yi Yang",
+        "Run-Hua Shi",
+        "Yu Zhang"
+      ],
+      "year": 2026,
+      "date": "2026-03-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1109/tdsc.2025.3642030",
+      "url": "https://doi.org/10.1109/tdsc.2025.3642030",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/tdsc.2025.3628710",
+      "title": "Bilinear Pairing and Deffie-Hellman Based Anonymous Authentication Protocol for the Internet of Vehicles",
+      "titleZh": "Bilinear Pairing and Deffie-Hellman Based 匿名认证 协议 for the Internet of Vehicles",
+      "authors": [
+        "Mustafa A. Al Sibahee",
+        "Zaid Ameen Abduljabbar",
+        "Vincent Omollo Nyangaresi",
+        "Jianqiang Li",
+        "Chengwen Luo",
+        "Alladoumbaye Ngueilbaye",
+        "Junchao Ma",
+        "Yijing Huang",
+        "Jin Zhang",
+        "Husam A. Neamah"
+      ],
+      "year": 2026,
+      "date": "2026-03-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1109/tdsc.2025.3628710",
+      "url": "https://doi.org/10.1109/tdsc.2025.3628710",
+      "citedBy": 2,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/tdsc.2025.3628884",
+      "title": "Blockchain-Assisted Conditional Anonymous Authentication and Adaptive Tree-Based Group Key Agreement for VANETs",
+      "titleZh": "区块链-Assisted Conditional 匿名认证 and Adaptive Tree-Based Group Key Agreement for VANETs",
+      "authors": [
+        "Haowen Tan",
+        "Mingliang Wang",
+        "Jian Shen",
+        "Pandi Vijayakumar",
+        "Sangman Moh",
+        "Q. M. Jonathan Wu"
+      ],
+      "year": 2026,
+      "date": "2026-03-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1109/tdsc.2025.3628884",
+      "url": "https://doi.org/10.1109/tdsc.2025.3628884",
+      "citedBy": 21,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tdsc.2025.3630137",
       "title": "FEAC: A New Construction of Fast and Expressive Anonymous Credential for Cloud Service",
+      "titleZh": "FEAC: A New Construction of Fast and Expressive 匿名凭证 for Cloud Service",
       "authors": [
         "Rui Shi",
         "Huamin Feng",
@@ -922,6 +1898,7 @@
     {
       "id": "10.1109/tdsc.2025.3640211",
       "title": "Weighted Threshold Anonymous Credentials With Redactable Fine-Grained Blind Signature for Auditable Lending System in Blockchains",
+      "titleZh": "Weighted 阈值 匿名凭证 With Redactable Fine-Grained Blind 签名 for Auditable Lending 系统 in 区块链s",
       "authors": [
         "Xianrui Zhang",
         "Jun Zhou",
@@ -949,6 +1926,7 @@
     {
       "id": "10.1109/tdsc.2026.3658312",
       "title": "Attribute-Based Credentials With Verifiable Human Binding: Toward Compactness and Revocability",
+      "titleZh": "基于属性的凭证 With Verifiable Human Binding: Toward Compactness and Revocability",
       "authors": [
         "Yulin Liu",
         "Debiao He",
@@ -974,8 +1952,61 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tdsc.2026.3668965",
+      "title": "Distributed Multi-Attribute Anonymous Certificate Management Scheme With Fine-Grained Revocation for Uncrewed Aerial Vehicles",
+      "titleZh": "Distributed Multi-Attribute Anonymous 证书 Management 方案 With Fine-Grained 撤销 for Uncrewed Aerial Vehicles",
+      "authors": [
+        "Qingyang Zhang",
+        "Bin Ren",
+        "Hong Zhong",
+        "Fengqun Wang",
+        "Mingwei Zeng",
+        "Jie Cui"
+      ],
+      "year": 2026,
+      "date": "2026-05-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous certificate"
+      ],
+      "doi": "10.1109/tdsc.2026.3668965",
+      "url": "https://doi.org/10.1109/tdsc.2026.3668965",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/tdsc.2026.3695233",
+      "title": "VOLE-PDRAA: An Efficient Privacy-Preserving Data Retrieval Protocol With Anonymous Authorization Based on Vector-OLE",
+      "titleZh": "VOLE-PDRAA: An 高效 隐私保护 Data Retrieval 协议 With 匿名授权 Based on Vector-OLE",
+      "authors": [
+        "Zuodong Wu",
+        "Dawei Zhang",
+        "Mianxiong Dong",
+        "Kaoru Ota"
+      ],
+      "year": 2026,
+      "date": "2026-07-01",
+      "venueId": "tdsc",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "venueShort": "TDSC",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tdsc.2026.3695233",
+      "url": "https://doi.org/10.1109/tdsc.2026.3695233",
+      "citedBy": 0,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tifs.2024.3443622",
       "title": "DTACB: Dynamic Threshold Anonymous Credentials With Batch-Showing",
+      "titleZh": "DTACB: 动态 阈值 匿名凭证 With Batch-Showing",
       "authors": [
         "Chen Li",
         "Jianting Ning",
@@ -1002,8 +2033,63 @@
       "source": "Crossref"
     },
     {
+      "id": "10.1109/tifs.2024.3409070",
+      "title": "PkT-SIN: A Secure Communication Protocol for Space Information Networks With Periodic <i>k</i>-Time Anonymous Authentication",
+      "titleZh": "PkT-SIN: A Secure Communication 协议 for Space Information Networks With Periodic <i>k</i>-Time 匿名认证",
+      "authors": [
+        "Yang Yang",
+        "Wenyi Xue",
+        "Jianfei Sun",
+        "Guomin Yang",
+        "Yingjiu Li",
+        "Hwee Hwa Pang",
+        "Robert H. Deng"
+      ],
+      "year": 2024,
+      "date": "2024-01-01",
+      "venueId": "tifs",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "venueShort": "TIFS",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [
+        "anonymous authentication"
+      ],
+      "doi": "10.1109/tifs.2024.3409070",
+      "url": "https://doi.org/10.1109/tifs.2024.3409070",
+      "citedBy": 17,
+      "source": "Crossref"
+    },
+    {
+      "id": "10.1109/tifs.2025.3526049",
+      "title": "A Privacy-Enhanced Traceable Anonymous Transaction Scheme for Blockchain",
+      "titleZh": "A 隐私-Enhanced 可追踪 Anonymous Transaction 方案 for 区块链",
+      "authors": [
+        "Lingyan Xue",
+        "Haiping Huang",
+        "Fu Xiao",
+        "Qi Li",
+        "Zhiwei Wang"
+      ],
+      "year": 2025,
+      "date": "2025-01-01",
+      "venueId": "tifs",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "venueShort": "TIFS",
+      "ccfLevel": "A+",
+      "type": "journal",
+      "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
+      "keywords": [],
+      "doi": "10.1109/tifs.2025.3526049",
+      "url": "https://doi.org/10.1109/tifs.2025.3526049",
+      "citedBy": 16,
+      "source": "Crossref"
+    },
+    {
       "id": "10.1109/tifs.2025.3636051",
       "title": "Benchmarking Selective Disclosure Mechanisms for Verifiable Credentials: A Systematic Comparison for Security and Privacy",
+      "titleZh": "Benchmarking 选择性披露 Mechanisms for 可验证凭证: A 系统atic Comparison for 安全 and 隐私",
       "authors": [
         "Alessandro Buldini",
         "Carlo Mazzocca",
@@ -1018,7 +2104,9 @@
       "ccfLevel": "A+",
       "type": "journal",
       "abstract": "Crossref did not provide an abstract for this record; use the DOI link for the publisher abstract/full text.",
-      "keywords": [],
+      "keywords": [
+        "verifiable credential"
+      ],
       "doi": "10.1109/tifs.2025.3636051",
       "url": "https://doi.org/10.1109/tifs.2025.3636051",
       "citedBy": 1,
@@ -1027,6 +2115,7 @@
     {
       "id": "10.1109/tifs.2025.3574979",
       "title": "Corrections to “On the Security of a Revocable Cross-Domain Anonymous Authentication in IIoT”",
+      "titleZh": "Corrections to “On the 安全 of a 可撤销 Cross-Domain 匿名认证 in IIoT”",
       "authors": [
         "Jianhong Zhang",
         "Chuming Shi"
@@ -1050,6 +2139,7 @@
     {
       "id": "10.1109/tifs.2025.3635058",
       "title": "DISC: Decentralized Identity System With Self-Sovereign Credential Aggregation",
+      "titleZh": "DISC: 去中心化身份 系统 With Self-Sovereign 凭证 Aggregation",
       "authors": [
         "Yang Yang",
         "Wai Keung Ching",
@@ -1076,6 +2166,7 @@
     {
       "id": "10.1109/tifs.2025.3555196",
       "title": "DkvSSO: Delegatable Keyed-Verification Credentials for Efficient Anonymous Single Sign-On",
+      "titleZh": "DkvSSO: 可委托 Keyed-Verification 凭证s for 高效 Anonymous Single Sign-On",
       "authors": [
         "Wenyi Xue",
         "Yang Yang",
@@ -1101,6 +2192,7 @@
     {
       "id": "10.1109/tifs.2024.3523198",
       "title": "Efficient Revocable Cross-Domain Anonymous Authentication Scheme for IIoT",
+      "titleZh": "高效 可撤销 Cross-Domain 匿名认证 方案 for IIoT",
       "authors": [
         "Mingwei Zeng",
         "Jie Cui",
@@ -1127,6 +2219,7 @@
     {
       "id": "10.1109/tifs.2025.3587182",
       "title": "FDAAC-CR: Practical Delegatable Attribute-Based Anonymous Credentials With Fine-Grained Delegation Management and Chainable Revocation",
+      "titleZh": "FDAAC-CR: Practical 可委托 Attribute-Based 匿名凭证 With Fine-Grained Delegation Management and Chainable 撤销",
       "authors": [
         "Min Xie",
         "Peichen Ju",
@@ -1157,6 +2250,7 @@
     {
       "id": "10.1109/tifs.2025.3592554",
       "title": "Multi-Authority Anonymous Credentials With Efficient and Decentralized Supervision",
+      "titleZh": "Multi-Authority 匿名凭证 With 高效 and Decentralized Supervision",
       "authors": [
         "Meng Jia",
         "Jing Chen",
@@ -1185,6 +2279,7 @@
     {
       "id": "10.1109/tifs.2026.3657109",
       "title": "Efficient Revocable Conditional Anonymous Authentication With Verifiable Self-Generated Pseudonyms for VANETs",
+      "titleZh": "高效 可撤销 Conditional 匿名认证 With Verifiable Self-Generated Pseudonyms for VANETs",
       "authors": [
         "Shuqin Luo",
         "Xuelin Cao",
@@ -1212,6 +2307,7 @@
     {
       "id": "10.1109/tifs.2026.3676668",
       "title": "FlyCred: Contractual Anonymous Credentials Based on Oracles and Events",
+      "titleZh": "FlyCred: Contractual 匿名凭证 Based on Oracles and Events",
       "authors": [
         "Rui Shi",
         "Yang Yang",
@@ -1240,6 +2336,7 @@
     {
       "id": "10.1109/tifs.2026.3657031",
       "title": "PQ-ABS: Post-Quantum Aggregate Blind Signature-Based Anonymous Authentication for Blockchain-Enabled IoMT",
+      "titleZh": "PQ-ABS: 后量子 Aggregate Blind 签名-Based 匿名认证 for 区块链-Enabled IoMT",
       "authors": [
         "Arman Ahmad",
         "S. Jagatheswari"
@@ -1263,6 +2360,7 @@
     {
       "id": "10.1109/tifs.2026.3698598",
       "title": "Regulator-Friendly Traceable Anonymous Credentials With Secure Outsourceable Record Retrieval",
+      "titleZh": "Regulator-Friendly 可追踪 匿名凭证 With Secure Outsourceable Record Retrieval",
       "authors": [
         "Chang Chen",
         "Guoyu Yang",
@@ -1291,6 +2389,7 @@
     {
       "id": "10.1109/tifs.2026.3696205",
       "title": "Threshold Issuance Selective Disclosure Credentials With Equivalence Class Signature",
+      "titleZh": "阈值 Issuance 选择性披露 凭证s With Equivalence Class 签名",
       "authors": [
         "Yulin Liu",
         "Debiao He",

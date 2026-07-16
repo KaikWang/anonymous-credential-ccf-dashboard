@@ -46,6 +46,42 @@ KEYWORDS = [
     "anonymous authorization credential",
     "credential revocation privacy",
     "BBS signature credential",
+    "verifiable credential",
+    "digital credential privacy",
+    "self sovereign identity credential",
+    "decentralized identity credential",
+    "anonymous certificate",
+    "pseudonymous credential",
+    "credential accumulator",
+    "certificate revocation accumulator",
+    "privacy authentication credential",
+    "credential wallet privacy",
+]
+
+VENUE_SCOPED_TERMS = [
+    "anonymous credential",
+    "anonymous credentials",
+    "verifiable credential",
+    "verifiable credentials",
+    "selective disclosure",
+    "anonymous authentication",
+    "anonymous authorization",
+    "revocable credential",
+    "credential revocation",
+    "attribute based credential",
+    "issuer hiding",
+    "traceable anonymous",
+    "unlinkable credential",
+    "pseudonymous credential",
+    "zero knowledge credential",
+    "privacy preserving credential",
+    "digital credential privacy",
+    "self sovereign identity",
+    "decentralized identity",
+    "anonymous certificate",
+    "certificate revocation",
+    "cryptographic accumulator",
+    "credential wallet",
 ]
 
 VENUES = [
@@ -55,7 +91,6 @@ VENUES = [
         "short": "TDSC",
         "type": "journal",
         "ccfLevel": "A+",
-        "aliases": ["ieee transactions on dependable and secure computing"],
         "aliases": ["ieee transactions on dependable and secure computing", "ieee trans. dependable secur. comput.", "ieee trans dependable secur comput"],
     },
     {
@@ -115,6 +150,22 @@ VENUES = [
         "aliases": ["usenix security symposium", "usenix security"],
     },
     {
+        "id": "infocom",
+        "name": "IEEE International Conference on Computer Communications",
+        "short": "INFOCOM",
+        "type": "conference",
+        "ccfLevel": "A+",
+        "aliases": ["ieee international conference on computer communications", "ieee infocom", "infocom"],
+    },
+    {
+        "id": "nsdi",
+        "name": "Symposium on Networked Systems Design and Implementation",
+        "short": "NSDI",
+        "type": "conference",
+        "ccfLevel": "A+",
+        "aliases": ["symposium on networked systems design and implementation", "networked systems design and implementation", "nsdi"],
+    },
+    {
         "id": "ndss",
         "name": "Network and Distributed System Security Symposium",
         "short": "NDSS",
@@ -163,6 +214,30 @@ VENUES = [
         "aliases": ["journal of computer security", "j. comput. secur.", "j comput secur"],
     },
     {
+        "id": "tosn",
+        "name": "ACM Transactions on Sensor Networks",
+        "short": "TOSN",
+        "type": "journal",
+        "ccfLevel": "A",
+        "aliases": ["acm transactions on sensor networks", "acm trans. sensor networks", "acm trans sensor networks"],
+    },
+    {
+        "id": "comnet",
+        "name": "Computer Networks",
+        "short": "Computer Networks",
+        "type": "journal",
+        "ccfLevel": "A",
+        "aliases": ["computer networks", "comput. networks", "comput networks"],
+    },
+    {
+        "id": "tcomm",
+        "name": "IEEE Transactions on Communications",
+        "short": "TCOM",
+        "type": "journal",
+        "ccfLevel": "A",
+        "aliases": ["ieee transactions on communications", "ieee trans. commun.", "ieee trans commun"],
+    },
+    {
         "id": "acsac",
         "name": "Annual Computer Security Applications Conference",
         "short": "ACSAC",
@@ -201,6 +276,30 @@ VENUES = [
         "type": "conference",
         "ccfLevel": "C/CCF B conf",
         "aliases": ["cryptographic hardware and embedded systems", "ches"],
+    },
+    {
+        "id": "dsn",
+        "name": "International Conference on Dependable Systems and Networks",
+        "short": "DSN",
+        "type": "conference",
+        "ccfLevel": "C/CCF B conf",
+        "aliases": ["international conference on dependable systems and networks", "dependable systems and networks", "dsn"],
+    },
+    {
+        "id": "raid",
+        "name": "International Symposium on Recent Advances in Intrusion Detection",
+        "short": "RAID",
+        "type": "conference",
+        "ccfLevel": "C/CCF B conf",
+        "aliases": ["recent advances in intrusion detection", "raid"],
+    },
+    {
+        "id": "srds",
+        "name": "IEEE International Symposium on Reliable Distributed Systems",
+        "short": "SRDS",
+        "type": "conference",
+        "ccfLevel": "C/CCF B conf",
+        "aliases": ["ieee international symposium on reliable distributed systems", "reliable distributed systems", "srds"],
     },
     {
         "id": "pkc",
@@ -256,6 +355,96 @@ def concepts_to_keywords(work: dict[str, Any], text: str) -> list[str]:
         if item not in deduped:
             deduped.append(item)
     return deduped[:8]
+
+
+def translate_title(title: str) -> str:
+    replacements = [
+        ("Post-Quantum", "后量子"),
+        ("Zero-Knowledge", "零知识"),
+        ("zero-knowledge", "零知识"),
+        ("Privacy-Preserving", "隐私保护"),
+        ("privacy-preserving", "隐私保护"),
+        ("Selective Disclosure", "选择性披露"),
+        ("selective disclosure", "选择性披露"),
+        ("Anonymous Credentials", "匿名凭证"),
+        ("Anonymous Credential", "匿名凭证"),
+        ("anonymous credentials", "匿名凭证"),
+        ("anonymous credential", "匿名凭证"),
+        ("Verifiable Credentials", "可验证凭证"),
+        ("Verifiable Credential", "可验证凭证"),
+        ("verifiable credentials", "可验证凭证"),
+        ("verifiable credential", "可验证凭证"),
+        ("Attribute-Based Credentials", "基于属性的凭证"),
+        ("Attribute-Based Credential", "基于属性的凭证"),
+        ("attribute-based credentials", "基于属性的凭证"),
+        ("attribute-based credential", "基于属性的凭证"),
+        ("Anonymous Authentication", "匿名认证"),
+        ("anonymous authentication", "匿名认证"),
+        ("Anonymous Authorization", "匿名授权"),
+        ("anonymous authorization", "匿名授权"),
+        ("Issuer-Hiding", "发行方隐藏"),
+        ("issuer-hiding", "发行方隐藏"),
+        ("Traceable", "可追踪"),
+        ("traceable", "可追踪"),
+        ("Revocable", "可撤销"),
+        ("revocable", "可撤销"),
+        ("Revocation", "撤销"),
+        ("revocation", "撤销"),
+        ("Credential", "凭证"),
+        ("credential", "凭证"),
+        ("Credentials", "凭证"),
+        ("credentials", "凭证"),
+        ("Certificate", "证书"),
+        ("certificate", "证书"),
+        ("Certificates", "证书"),
+        ("certificates", "证书"),
+        ("Accumulator", "累加器"),
+        ("accumulator", "累加器"),
+        ("Blockchain", "区块链"),
+        ("blockchain", "区块链"),
+        ("Wallet", "钱包"),
+        ("wallet", "钱包"),
+        ("Decentralized Identity", "去中心化身份"),
+        ("decentralized identity", "去中心化身份"),
+        ("Self-Sovereign Identity", "自主主权身份"),
+        ("self-sovereign identity", "自主主权身份"),
+        ("Authentication", "认证"),
+        ("authentication", "认证"),
+        ("Authorization", "授权"),
+        ("authorization", "授权"),
+        ("Privacy", "隐私"),
+        ("privacy", "隐私"),
+        ("Security", "安全"),
+        ("security", "安全"),
+        ("Efficient", "高效"),
+        ("efficient", "高效"),
+        ("Dynamic", "动态"),
+        ("dynamic", "动态"),
+        ("Threshold", "阈值"),
+        ("threshold", "阈值"),
+        ("Delegatable", "可委托"),
+        ("delegatable", "可委托"),
+        ("Lattice", "格"),
+        ("lattices", "格"),
+        ("Signatures", "签名"),
+        ("Signature", "签名"),
+        ("Proofs", "证明"),
+        ("Proof", "证明"),
+        ("Scheme", "方案"),
+        ("scheme", "方案"),
+        ("System", "系统"),
+        ("system", "系统"),
+        ("Framework", "框架"),
+        ("framework", "框架"),
+        ("Protocol", "协议"),
+        ("protocol", "协议"),
+    ]
+    translated = title
+    for source, target in replacements:
+        translated = translated.replace(source, target)
+    if translated == title:
+        return title
+    return translated
 
 
 def venue_for(work: dict[str, Any]) -> dict[str, Any] | None:
@@ -358,8 +547,30 @@ def crossref_venue_for(item: dict[str, Any]) -> dict[str, Any] | None:
 def crossref_related(item: dict[str, Any]) -> bool:
     title = " ".join(item.get("title") or [])
     abstract = re.sub(r"<[^>]+>", " ", item.get("abstract") or "")
+    title_norm = norm(title)
+    abstract_norm = norm(abstract)
     normalized = norm(f"{title} {abstract}")
-    if any(norm(keyword) in normalized for keyword in KEYWORDS):
+    strong_phrases = [
+        "anonymous credential",
+        "anonymous credentials",
+        "verifiable credential",
+        "verifiable credentials",
+        "attribute based credential",
+        "selective disclosure",
+        "issuer hiding",
+        "traceable anonymous",
+        "revocable credential",
+        "credential revocation",
+        "anonymous authentication",
+        "anonymous authorization",
+        "zero knowledge credential",
+        "privacy preserving credential",
+    ]
+    if any(phrase in title_norm for phrase in strong_phrases):
+        return True
+    if any(norm(keyword) in title_norm for keyword in KEYWORDS):
+        return True
+    if any(phrase in abstract_norm for phrase in strong_phrases):
         return True
     credential_terms = ["credential", "credentials", "certificate", "certificates"]
     privacy_terms = [
@@ -377,8 +588,14 @@ def crossref_related(item: dict[str, Any]) -> bool:
         "verifiable",
         "decentralized identity",
         "bbs",
+        "identity",
+        "wallet",
+        "pseudonym",
+        "accumulator",
+        "blind",
+        "issuer",
     ]
-    return any(term in normalized for term in credential_terms) and any(
+    return any(term in title_norm for term in credential_terms) and any(
         marker in normalized
         for marker in privacy_terms
     )
@@ -396,7 +613,7 @@ def fetch_crossref() -> list[dict[str, Any]]:
             params = {
                 "query.bibliographic": keyword,
                 "filter": filter_value,
-                "rows": 100,
+                "rows": 1000,
                 "mailto": "anonymous-credential-dashboard@example.com",
             }
             response = None
@@ -420,6 +637,91 @@ def fetch_crossref() -> list[dict[str, Any]]:
                     key = item.get("DOI") or item.get("URL") or " ".join(item.get("title") or [])
                     items[key] = item
             time.sleep(0.2)
+    title_terms = [
+        "credential",
+        "credentials",
+        "anonymous authentication",
+        "selective disclosure",
+        "certificate revocation",
+        "cryptographic accumulator",
+        "decentralized identity",
+        "zero knowledge",
+        "privacy wallet",
+        "anonymous certificate",
+    ]
+    for term in title_terms:
+        params = {
+            "query.title": term,
+            "filter": f"from-pub-date:{FROM_DATE},until-pub-date:{TO_DATE}",
+            "rows": 1000,
+            "mailto": "anonymous-credential-dashboard@example.com",
+        }
+        response = None
+        for attempt in range(3):
+            try:
+                response = session.get(CROSSREF, params=params, timeout=30)
+                if response.status_code in {429, 500, 502, 503, 504}:
+                    time.sleep(3 + attempt * 5)
+                    continue
+                break
+            except requests.RequestException:
+                time.sleep(3 + attempt * 5)
+        if response is None:
+            continue
+        try:
+            response.raise_for_status()
+        except requests.RequestException:
+            continue
+        for item in response.json().get("message", {}).get("items", []):
+            if crossref_related(item) and crossref_venue_for(item):
+                key = item.get("DOI") or item.get("URL") or " ".join(item.get("title") or [])
+                items[key] = item
+        time.sleep(0.2)
+    if os.environ.get("INCLUDE_VENUE_SWEEP") != "1":
+        return list(items.values())
+    scoped_terms = [
+        "credential",
+        "credentials",
+        "verifiable credential",
+        "anonymous credential",
+        "anonymous authentication",
+        "selective disclosure",
+        "certificate revocation",
+        "cryptographic accumulator",
+        "decentralized identity",
+        "zero knowledge",
+    ]
+    for venue in [*VENUES, CANDIDATE_VENUE]:
+        venue_query = venue["name"]
+        for term in scoped_terms:
+            params = {
+                "query.title": term,
+                "query.container-title": venue_query,
+                "filter": f"from-pub-date:{FROM_DATE},until-pub-date:{TO_DATE}",
+                "rows": 100,
+                "mailto": "anonymous-credential-dashboard@example.com",
+            }
+            response = None
+            for attempt in range(3):
+                try:
+                    response = session.get(CROSSREF, params=params, timeout=30)
+                    if response.status_code in {429, 500, 502, 503, 504}:
+                        time.sleep(3 + attempt * 5)
+                        continue
+                    break
+                except requests.RequestException:
+                    time.sleep(3 + attempt * 5)
+            if response is None:
+                continue
+            try:
+                response.raise_for_status()
+            except requests.RequestException:
+                continue
+            for item in response.json().get("message", {}).get("items", []):
+                if crossref_related(item) and crossref_venue_for(item):
+                    key = item.get("DOI") or item.get("URL") or " ".join(item.get("title") or [])
+                    items[key] = item
+            time.sleep(0.05)
     return list(items.values())
 
 
@@ -523,9 +825,11 @@ def format_work(work: dict[str, Any]) -> dict[str, Any]:
         if (a.get("author") or {}).get("display_name")
     ]
     doi = work.get("doi")
+    title = work.get("title") or "Untitled"
     return {
         "id": work["id"],
-        "title": work.get("title") or "Untitled",
+        "title": title,
+        "titleZh": translate_title(title),
         "authors": authors[:12],
         "year": work.get("publication_year"),
         "date": work.get("publication_date") or str(work.get("publication_year") or ""),
@@ -559,6 +863,7 @@ def format_crossref(item: dict[str, Any]) -> dict[str, Any]:
     return {
         "id": doi or item.get("URL") or title,
         "title": title,
+        "titleZh": translate_title(title),
         "authors": authors[:12],
         "year": year,
         "date": date_value,
@@ -582,9 +887,11 @@ def format_dblp(info: dict[str, Any]) -> dict[str, Any]:
     doi = info.get("doi")
     year = int(info.get("year", 0) or 0) or None
     url = info.get("ee") or info.get("url") or (f"https://doi.org/{doi}" if doi else "")
+    title = info.get("title") or "Untitled"
     return {
         "id": doi or info.get("url") or info.get("title"),
-        "title": info.get("title") or "Untitled",
+        "title": title,
+        "titleZh": translate_title(title),
         "authors": [author for author in dblp_authors(info.get("authors")) if author][:12],
         "year": year,
         "date": f"{year}-01-01" if year else "",
