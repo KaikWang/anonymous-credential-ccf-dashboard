@@ -5,7 +5,7 @@
 ## 数据口径
 
 - CCF/导向目录来源：`/home/wkk/CCF_rank/Rank.pdf`
-- 论文索引来源：OpenAlex API
+- 论文索引来源：OpenAlex API 优先；如遇限流，自动切换 Crossref API
 - 关键词：anonymous credential, anonymous credentials, attribute-based credential, privacy-preserving credential, selective disclosure credential, zero-knowledge credential, revocable anonymous credential, anonymous authentication
 - Venue 白名单：从 PDF 中“信息安全”条目和 CCF B 类安全/密码会议条目整理。
 
@@ -17,4 +17,3 @@ python3 -m http.server 4173
 ```
 
 打开 `http://localhost:4173`。
-
